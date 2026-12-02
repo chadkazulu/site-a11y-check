@@ -1,0 +1,176 @@
+{
+ "date": "2026-12-02",
+ "site": "Empire Drywall",
+ "base": "https://empiredrywallandframing.com/",
+ "source": "sitemap_index.xml",
+ "results": [
+  {
+   "url": "https://empiredrywallandframing.com/",
+   "path": "/",
+   "view": "phone",
+   "status": "ok",
+   "http": 200,
+   "title": "Drywall & Steel Stud Framing Contractor in Redding, CA | Empire Drywall",
+   "axe": "4.10.3",
+   "passes": 48,
+   "violations": [],
+   "needsReview": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 8,
+     "reasons": [
+      "bgOverlap",
+      "bgGradient",
+      "elmPartiallyObscuring",
+      "elmPartiallyObscured"
+     ]
+    }
+   ]
+  },
+  {
+   "url": "https://empiredrywallandframing.com/",
+   "path": "/",
+   "view": "desktop",
+   "status": "ok",
+   "http": 200,
+   "title": "Drywall & Steel Stud Framing Contractor in Redding, CA | Empire Drywall",
+   "axe": "4.10.3",
+   "passes": 47,
+   "violations": [],
+   "needsReview": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 15,
+     "reasons": [
+      "bgOverlap",
+      "bgGradient",
+      "elmPartiallyObscured",
+      "elmPartiallyObscuring"
+     ]
+    }
+   ]
+  },
+  {
+   "url": "https://empiredrywallandframing.com/privacy-statement/",
+   "path": "/privacy-statement/",
+   "view": "phone",
+   "status": "ok",
+   "http": 200,
+   "title": "Privacy Statement - Empire Drywall",
+   "axe": "4.10.3",
+   "passes": 42,
+   "violations": [],
+   "needsReview": []
+  },
+  {
+   "url": "https://empiredrywallandframing.com/privacy-statement/",
+   "path": "/privacy-statement/",
+   "view": "desktop",
+   "status": "ok",
+   "http": 200,
+   "title": "Privacy Statement - Empire Drywall",
+   "axe": "4.10.3",
+   "passes": 41,
+   "violations": [],
+   "needsReview": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 6,
+     "reasons": [
+      "bgOverlap",
+      "elmPartiallyObscuring"
+     ]
+    }
+   ]
+  },
+  {
+   "url": "https://empiredrywallandframing.com/cookie-policy-us/",
+   "path": "/cookie-policy-us/",
+   "view": "phone",
+   "status": "ok",
+   "http": 200,
+   "title": "Cookie Policy - Empire Drywall",
+   "axe": "4.10.3",
+   "passes": 42,
+   "violations": [],
+   "needsReview": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 1,
+     "reasons": [
+      "elmPartiallyObscuring"
+     ]
+    }
+   ]
+  },
+  {
+   "url": "https://empiredrywallandframing.com/cookie-policy-us/",
+   "path": "/cookie-policy-us/",
+   "view": "desktop",
+   "status": "ok",
+   "http": 200,
+   "title": "Cookie Policy - Empire Drywall",
+   "axe": "4.10.3",
+   "passes": 41,
+   "violations": [],
+   "needsReview": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 6,
+     "reasons": [
+      "bgOverlap",
+      "elmPartiallyObscuring"
+     ]
+    }
+   ]
+  },
+  {
+   "url": "https://empiredrywallandframing.com/accessibility-statement/",
+   "path": "/accessibility-statement/",
+   "view": "phone",
+   "status": "ok",
+   "http": 200,
+   "title": "Accessibility Statement - Empire Drywall",
+   "axe": "4.10.3",
+   "passes": 42,
+   "violations": [],
+   "needsReview": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 1,
+     "reasons": [
+      "elmPartiallyObscuring"
+     ]
+    }
+   ]
+  },
+  {
+   "url": "https://empiredrywallandframing.com/accessibility-statement/",
+   "path": "/accessibility-statement/",
+   "view": "desktop",
+   "status": "ok",
+   "http": 200,
+   "title": "Accessibility Statement - Empire Drywall",
+   "axe": "4.10.3",
+   "passes": 41,
+   "violations": [],
+   "needsReview": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 6,
+     "reasons": [
+      "bgOverlap",
+      "elmPartiallyObscuring"
+     ]
+    }
+   ]
+  }
+ ]
+}
