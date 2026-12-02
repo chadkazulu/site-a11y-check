@@ -1,0 +1,55 @@
+name: Full-site accessibility scan (axe-core)
+
+on:
+  workflow_dispatch:
+    inputs:
+      site:
+        description: "Which site to scan (every page in its sitemap)"
+        required: true
+        default: trade-school
+        type: choice
+        options:
+          - trade-school
+          - empire-drywall
+          - white-bear
+          - community-fund
+          - empire-painting
+
+permissions:
+  contents: write   # only to save the report in this repository
+
+concurrency:
+  group: axe-scans   # one full-site scan at a time, so the hosting firewall isn't hit by two at once
+  cancel-in-progress: false
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Install axe-core and Playwright
+        run: |
+          npm install --no-audit --no-fund
+          npx playwright install --with-deps chromium
+
+      - name: Scan every page of the chosen site (read-only)
+        env:
+          SITE: ${{ inputs.site }}
+        run: node scan-site.mjs "$SITE"
+
+      - name: Save the report in the repository
+        env:
+          SITE: ${{ inputs.site }}
+        run: |
+          git config user.name "a11y-scan-bot"
+          git config user.email "a11y-scan-bot@users.noreply.github.com"
+          git add reports
+          git commit -m "Full-site accessibility scan: $SITE $(date -u +%F)" || echo "No changes"
+          git pull --rebase
+          git push
