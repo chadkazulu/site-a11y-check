@@ -1,0 +1,42 @@
+name: Weekly accessibility scan (axe-core)
+
+on:
+  schedule:
+    # Wednesdays 20:17 UTC = 12:17 pm Pacific in winter, 1:17 pm in summer,
+    # so the results are ready before Claude's weekly check at 1:43 pm Pacific.
+    - cron: "17 20 * * 3"
+  workflow_dispatch: {}   # "Run workflow" button for an on-demand scan
+
+permissions:
+  contents: write   # only to save the report in this repository
+
+concurrency:
+  group: axe-weekly
+  cancel-in-progress: false
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Install axe-core and Playwright
+        run: |
+          npm install --no-audit --no-fund
+          npx playwright install --with-deps chromium
+
+      - name: Scan the five home pages (read-only)
+        run: node scan.mjs
+
+      - name: Save the report in the repository
+        run: |
+          git config user.name "a11y-scan-bot"
+          git config user.email "a11y-scan-bot@users.noreply.github.com"
+          git add reports
+          git commit -m "Accessibility scan $(date -u +%F)" || echo "No changes"
+          git push
