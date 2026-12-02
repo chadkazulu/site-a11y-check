@@ -1,0 +1,237 @@
+{
+ "date": "2026-12-02",
+ "results": [
+  {
+   "site": "Empire Drywall",
+   "url": "https://empiredrywallandframing.com/",
+   "view": "phone",
+   "status": "ok",
+   "http": 200,
+   "title": "Drywall & Steel Stud Framing Contractor in Redding, CA | Empire Drywall",
+   "axe": "4.10.3",
+   "passes": 48,
+   "violations": [],
+   "needsReview": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 8,
+     "reasons": [
+      "bgOverlap",
+      "bgGradient",
+      "elmPartiallyObscuring",
+      "elmPartiallyObscured"
+     ]
+    }
+   ]
+  },
+  {
+   "site": "Empire Drywall",
+   "url": "https://empiredrywallandframing.com/",
+   "view": "desktop",
+   "status": "ok",
+   "http": 200,
+   "title": "Drywall & Steel Stud Framing Contractor in Redding, CA | Empire Drywall",
+   "axe": "4.10.3",
+   "passes": 47,
+   "violations": [],
+   "needsReview": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 15,
+     "reasons": [
+      "bgOverlap",
+      "bgGradient",
+      "elmPartiallyObscured",
+      "elmPartiallyObscuring"
+     ]
+    }
+   ]
+  },
+  {
+   "site": "The Trade School",
+   "url": "https://thetradeschool.org/",
+   "view": "phone",
+   "status": "ok",
+   "http": 200,
+   "title": "Construction Trade School in Redding, CA - The Trade School",
+   "axe": "4.10.3",
+   "passes": 43,
+   "violations": [],
+   "needsReview": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 15,
+     "reasons": [
+      "bgImage",
+      "elmPartiallyObscuring"
+     ]
+    }
+   ]
+  },
+  {
+   "site": "The Trade School",
+   "url": "https://thetradeschool.org/",
+   "view": "desktop",
+   "status": "ok",
+   "http": 200,
+   "title": "Construction Trade School in Redding, CA - The Trade School",
+   "axe": "4.10.3",
+   "passes": 44,
+   "violations": [],
+   "needsReview": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 15,
+     "reasons": [
+      "bgImage",
+      "elmPartiallyObscuring"
+     ]
+    }
+   ]
+  },
+  {
+   "site": "White Bear Construction",
+   "url": "https://whitebearconstruction.com/",
+   "view": "phone",
+   "status": "ok",
+   "http": 200,
+   "title": "White Bear Construction, Inc. | General Engineering Contractor in Alturas, CA",
+   "axe": "4.10.3",
+   "passes": 49,
+   "violations": [],
+   "needsReview": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 6,
+     "reasons": [
+      "bgImage",
+      "elmPartiallyObscured",
+      "elmPartiallyObscuring"
+     ]
+    }
+   ]
+  },
+  {
+   "site": "White Bear Construction",
+   "url": "https://whitebearconstruction.com/",
+   "view": "desktop",
+   "status": "ok",
+   "http": 200,
+   "title": "White Bear Construction, Inc. | General Engineering Contractor in Alturas, CA",
+   "axe": "4.10.3",
+   "passes": 48,
+   "violations": [],
+   "needsReview": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 13,
+     "reasons": [
+      "bgOverlap",
+      "bgImage",
+      "elmPartiallyObscured",
+      "elmPartiallyObscuring"
+     ]
+    }
+   ]
+  },
+  {
+   "site": "SBE Community Fund",
+   "url": "https://sbecfund.org/",
+   "view": "phone",
+   "status": "ok",
+   "http": 200,
+   "title": "SBE Community Fund | Building Our Community",
+   "axe": "4.10.3",
+   "passes": 44,
+   "violations": [],
+   "needsReview": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 3,
+     "reasons": [
+      "bgImage",
+      "elmPartiallyObscured",
+      "elmPartiallyObscuring"
+     ]
+    }
+   ]
+  },
+  {
+   "site": "SBE Community Fund",
+   "url": "https://sbecfund.org/",
+   "view": "desktop",
+   "status": "ok",
+   "http": 200,
+   "title": "SBE Community Fund | Building Our Community",
+   "axe": "4.10.3",
+   "passes": 45,
+   "violations": [],
+   "needsReview": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 10,
+     "reasons": [
+      "bgOverlap",
+      "bgGradient",
+      "elmPartiallyObscuring",
+      "elmPartiallyObscured"
+     ]
+    }
+   ]
+  },
+  {
+   "site": "Empire Painting",
+   "url": "https://empirepaintingcompany.com/",
+   "view": "phone",
+   "status": "ok",
+   "http": 200,
+   "title": "House Painters in Redding, CA | Empire Painting Company",
+   "axe": "4.10.3",
+   "passes": 50,
+   "violations": [],
+   "needsReview": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 4,
+     "reasons": [
+      "bgImage",
+      "elmPartiallyObscured"
+     ]
+    }
+   ]
+  },
+  {
+   "site": "Empire Painting",
+   "url": "https://empirepaintingcompany.com/",
+   "view": "desktop",
+   "status": "ok",
+   "http": 200,
+   "title": "House Painters in Redding, CA | Empire Painting Company",
+   "axe": "4.10.3",
+   "passes": 49,
+   "violations": [],
+   "needsReview": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 11,
+     "reasons": [
+      "bgOverlap",
+      "bgImage",
+      "elmPartiallyObscured",
+      "elmPartiallyObscuring"
+     ]
+    }
+   ]
+  }
+ ]
+}
