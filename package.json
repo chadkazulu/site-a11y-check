@@ -1,0 +1,11 @@
+{
+  "name": "site-a11y-check",
+  "private": true,
+  "description": "Weekly axe-core accessibility scan of five WordPress home pages (read-only).",
+  "type": "module",
+  "scripts": { "scan": "node scan.mjs" },
+  "dependencies": {
+    "@axe-core/playwright": "4.10.2",
+    "playwright": "1.63.0"
+  }
+}
