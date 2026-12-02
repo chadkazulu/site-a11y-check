@@ -1,0 +1,184 @@
+{
+ "date": "2026-12-02",
+ "site": "SBE Community Fund",
+ "base": "https://sbecfund.org/",
+ "source": "sitemap_index.xml",
+ "results": [
+  {
+   "url": "https://sbecfund.org/",
+   "path": "/",
+   "view": "phone",
+   "status": "ok",
+   "http": 200,
+   "title": "SBE Community Fund | Building Our Community",
+   "axe": "4.10.3",
+   "passes": 44,
+   "violations": [],
+   "needsReview": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 3,
+     "reasons": [
+      "bgImage",
+      "elmPartiallyObscured",
+      "elmPartiallyObscuring"
+     ]
+    }
+   ]
+  },
+  {
+   "url": "https://sbecfund.org/",
+   "path": "/",
+   "view": "desktop",
+   "status": "ok",
+   "http": 200,
+   "title": "SBE Community Fund | Building Our Community",
+   "axe": "4.10.3",
+   "passes": 45,
+   "violations": [],
+   "needsReview": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 10,
+     "reasons": [
+      "bgOverlap",
+      "bgGradient",
+      "elmPartiallyObscuring",
+      "elmPartiallyObscured"
+     ]
+    }
+   ]
+  },
+  {
+   "url": "https://sbecfund.org/privacy-policy/",
+   "path": "/privacy-policy/",
+   "view": "phone",
+   "status": "ok",
+   "http": 200,
+   "title": "Privacy Policy | SBE Community Fund",
+   "axe": "4.10.3",
+   "passes": 46,
+   "violations": [],
+   "needsReview": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 1,
+     "reasons": [
+      "elmPartiallyObscuring"
+     ]
+    }
+   ]
+  },
+  {
+   "url": "https://sbecfund.org/privacy-policy/",
+   "path": "/privacy-policy/",
+   "view": "desktop",
+   "status": "ok",
+   "http": 200,
+   "title": "Privacy Policy | SBE Community Fund",
+   "axe": "4.10.3",
+   "passes": 45,
+   "violations": [],
+   "needsReview": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 8,
+     "reasons": [
+      "bgOverlap",
+      "elmPartiallyObscuring"
+     ]
+    }
+   ]
+  },
+  {
+   "url": "https://sbecfund.org/cookie-policy/",
+   "path": "/cookie-policy/",
+   "view": "phone",
+   "status": "ok",
+   "http": 200,
+   "title": "Cookie Policy | SBE Community Fund",
+   "axe": "4.10.3",
+   "passes": 46,
+   "violations": [],
+   "needsReview": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 1,
+     "reasons": [
+      "elmPartiallyObscuring"
+     ]
+    }
+   ]
+  },
+  {
+   "url": "https://sbecfund.org/cookie-policy/",
+   "path": "/cookie-policy/",
+   "view": "desktop",
+   "status": "ok",
+   "http": 200,
+   "title": "Cookie Policy | SBE Community Fund",
+   "axe": "4.10.3",
+   "passes": 45,
+   "violations": [],
+   "needsReview": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 8,
+     "reasons": [
+      "bgOverlap",
+      "elmPartiallyObscuring"
+     ]
+    }
+   ]
+  },
+  {
+   "url": "https://sbecfund.org/accessibility-statement/",
+   "path": "/accessibility-statement/",
+   "view": "phone",
+   "status": "ok",
+   "http": 200,
+   "title": "Accessibility Statement | SBE Community Fund",
+   "axe": "4.10.3",
+   "passes": 46,
+   "violations": [],
+   "needsReview": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 1,
+     "reasons": [
+      "elmPartiallyObscuring"
+     ]
+    }
+   ]
+  },
+  {
+   "url": "https://sbecfund.org/accessibility-statement/",
+   "path": "/accessibility-statement/",
+   "view": "desktop",
+   "status": "ok",
+   "http": 200,
+   "title": "Accessibility Statement | SBE Community Fund",
+   "axe": "4.10.3",
+   "passes": 45,
+   "violations": [],
+   "needsReview": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 8,
+     "reasons": [
+      "bgOverlap",
+      "elmPartiallyObscuring"
+     ]
+    }
+   ]
+  }
+ ]
+}
