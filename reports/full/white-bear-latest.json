@@ -1,0 +1,263 @@
+{
+ "date": "2026-12-02",
+ "site": "White Bear Construction",
+ "base": "https://whitebearconstruction.com/",
+ "source": "sitemap_index.xml",
+ "results": [
+  {
+   "url": "https://whitebearconstruction.com/",
+   "path": "/",
+   "view": "phone",
+   "status": "ok",
+   "http": 200,
+   "title": "White Bear Construction, Inc. | General Engineering Contractor in Alturas, CA",
+   "axe": "4.10.3",
+   "passes": 49,
+   "violations": [],
+   "needsReview": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 6,
+     "reasons": [
+      "bgImage",
+      "elmPartiallyObscured",
+      "elmPartiallyObscuring"
+     ]
+    }
+   ]
+  },
+  {
+   "url": "https://whitebearconstruction.com/",
+   "path": "/",
+   "view": "desktop",
+   "status": "ok",
+   "http": 200,
+   "title": "White Bear Construction, Inc. | General Engineering Contractor in Alturas, CA",
+   "axe": "4.10.3",
+   "passes": 48,
+   "violations": [],
+   "needsReview": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 13,
+     "reasons": [
+      "bgOverlap",
+      "bgImage",
+      "elmPartiallyObscured",
+      "elmPartiallyObscuring"
+     ]
+    }
+   ]
+  },
+  {
+   "url": "https://whitebearconstruction.com/job-opportunities/",
+   "path": "/job-opportunities/",
+   "view": "phone",
+   "status": "ok",
+   "http": 200,
+   "title": "Construction Jobs in Alturas, CA - White Bear Construction",
+   "axe": "4.10.3",
+   "passes": 41,
+   "violations": [],
+   "needsReview": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 1,
+     "reasons": [
+      "elmPartiallyObscuring"
+     ]
+    }
+   ]
+  },
+  {
+   "url": "https://whitebearconstruction.com/job-opportunities/",
+   "path": "/job-opportunities/",
+   "view": "desktop",
+   "status": "ok",
+   "http": 200,
+   "title": "Construction Jobs in Alturas, CA - White Bear Construction",
+   "axe": "4.10.3",
+   "passes": 42,
+   "violations": [],
+   "needsReview": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 7,
+     "reasons": [
+      "bgOverlap",
+      "elmPartiallyObscuring"
+     ]
+    }
+   ]
+  },
+  {
+   "url": "https://whitebearconstruction.com/privacy-policy/",
+   "path": "/privacy-policy/",
+   "view": "phone",
+   "status": "ok",
+   "http": 200,
+   "title": "Privacy Policy - White Bear Construction",
+   "axe": "4.10.3",
+   "passes": 42,
+   "violations": [],
+   "needsReview": []
+  },
+  {
+   "url": "https://whitebearconstruction.com/privacy-policy/",
+   "path": "/privacy-policy/",
+   "view": "desktop",
+   "status": "ok",
+   "http": 200,
+   "title": "Privacy Policy - White Bear Construction",
+   "axe": "4.10.3",
+   "passes": 41,
+   "violations": [],
+   "needsReview": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 7,
+     "reasons": [
+      "bgOverlap",
+      "elmPartiallyObscuring"
+     ]
+    }
+   ]
+  },
+  {
+   "url": "https://whitebearconstruction.com/cookie-policy/",
+   "path": "/cookie-policy/",
+   "view": "phone",
+   "status": "ok",
+   "http": 200,
+   "title": "Cookie Policy - White Bear Construction",
+   "axe": "4.10.3",
+   "passes": 42,
+   "violations": [],
+   "needsReview": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 1,
+     "reasons": [
+      "elmPartiallyObscuring"
+     ]
+    }
+   ]
+  },
+  {
+   "url": "https://whitebearconstruction.com/cookie-policy/",
+   "path": "/cookie-policy/",
+   "view": "desktop",
+   "status": "ok",
+   "http": 200,
+   "title": "Cookie Policy - White Bear Construction",
+   "axe": "4.10.3",
+   "passes": 41,
+   "violations": [],
+   "needsReview": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 7,
+     "reasons": [
+      "bgOverlap",
+      "elmPartiallyObscuring"
+     ]
+    }
+   ]
+  },
+  {
+   "url": "https://whitebearconstruction.com/accessibility-statement/",
+   "path": "/accessibility-statement/",
+   "view": "phone",
+   "status": "ok",
+   "http": 200,
+   "title": "Accessibility Statement - White Bear Construction",
+   "axe": "4.10.3",
+   "passes": 42,
+   "violations": [],
+   "needsReview": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 1,
+     "reasons": [
+      "elmPartiallyObscuring"
+     ]
+    }
+   ]
+  },
+  {
+   "url": "https://whitebearconstruction.com/accessibility-statement/",
+   "path": "/accessibility-statement/",
+   "view": "desktop",
+   "status": "ok",
+   "http": 200,
+   "title": "Accessibility Statement - White Bear Construction",
+   "axe": "4.10.3",
+   "passes": 41,
+   "violations": [],
+   "needsReview": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 7,
+     "reasons": [
+      "bgOverlap",
+      "elmPartiallyObscuring"
+     ]
+    }
+   ]
+  },
+  {
+   "url": "https://whitebearconstruction.com/meet-our-team/",
+   "path": "/meet-our-team/",
+   "view": "phone",
+   "status": "ok",
+   "http": 200,
+   "title": "Meet Our Team - White Bear Construction",
+   "axe": "4.10.3",
+   "passes": 42,
+   "violations": [],
+   "needsReview": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 7,
+     "reasons": [
+      "bgGradient",
+      "elmPartiallyObscuring"
+     ]
+    }
+   ]
+  },
+  {
+   "url": "https://whitebearconstruction.com/meet-our-team/",
+   "path": "/meet-our-team/",
+   "view": "desktop",
+   "status": "ok",
+   "http": 200,
+   "title": "Meet Our Team - White Bear Construction",
+   "axe": "4.10.3",
+   "passes": 42,
+   "violations": [],
+   "needsReview": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 13,
+     "reasons": [
+      "bgOverlap",
+      "bgGradient",
+      "elmPartiallyObscuring"
+     ]
+    }
+   ]
+  }
+ ]
+}
