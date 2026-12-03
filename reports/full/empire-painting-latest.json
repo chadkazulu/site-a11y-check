@@ -1,5 +1,5 @@
 {
- "date": "2026-12-02",
+ "date": "2026-12-03",
  "site": "Empire Painting",
  "base": "https://empirepaintingcompany.com/",
  "source": "sitemap_index.xml",
@@ -59,76 +59,7 @@
    "title": "Cookie Policy - Empire Painting",
    "axe": "4.10.3",
    "passes": 42,
-   "violations": [
-    {
-     "id": "color-contrast",
-     "impact": "serious",
-     "help": "Elements must meet minimum color contrast ratio thresholds",
-     "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/color-contrast?application=playwright",
-     "count": 8,
-     "nodes": [
-      {
-       "target": "a[target=\"_blank\"][rel=\"noopener\"]:nth-child(3)",
-       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.86 (foreground color: #c9671c, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1",
-       "html": "<a href=\"https://policies.google.com/privacy\" target=\"_blank\" rel=\"noopener\">Google Privacy Policy<span class=\"std-sr\"> (opens in a new tab)</span></a>"
-      },
-      {
-       "target": "a[target=\"_blank\"][rel=\"noopener\"]:nth-child(4)",
-       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.86 (foreground color: #c9671c, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1",
-       "html": "<a href=\"https://policies.google.com/terms\" target=\"_blank\" rel=\"noopener\">Terms of Service<span class=\"std-sr\"> (opens in a new tab)</span></a>"
-      },
-      {
-       "target": ".wp-block-paragraph:nth-child(11) > a[target=\"_blank\"][rel=\"noopener\"]:nth-child(1)",
-       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.86 (foreground color: #c9671c, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1",
-       "html": "<a href=\"https://policies.google.com/privacy\" target=\"_blank\" rel=\"noopener\">Privacy Policy<span class=\"std-sr\"> (opens in a new tab)</span></a>"
-      },
-      {
-       "target": ".wp-block-paragraph:nth-child(11) > a[target=\"_blank\"][rel=\"noopener\"]:nth-child(2)",
-       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.86 (foreground color: #c9671c, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1",
-       "html": "<a href=\"https://policies.google.com/technologies/partner-sites\" target=\"_blank\" rel=\"noopener\">how Google uses information from sites that use its services<span class=\"std-sr\"> (opens in a new tab)</"
-      },
-      {
-       "target": "li:nth-child(2) > a[target=\"_blank\"][rel=\"noopener\"]",
-       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.86 (foreground color: #c9671c, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1",
-       "html": "<a href=\"https://tools.google.com/dlpage/gaoptout\" target=\"_blank\" rel=\"noopener\">browser add-on<span class=\"std-sr\"> (opens in a new tab)</span></a>"
-      }
-     ]
-    },
-    {
-     "id": "link-in-text-block",
-     "impact": "serious",
-     "help": "Links must be distinguishable without relying on color",
-     "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/link-in-text-block?application=playwright",
-     "count": 5,
-     "nodes": [
-      {
-       "target": "a[target=\"_blank\"][rel=\"noopener\"]:nth-child(3)",
-       "summary": "Fix any of the following:\n  The link has insufficient color contrast of 1.48:1 with the surrounding text. (Minimum contrast is 3:1, link text: #c9671c, surrounding text: #666666)\n  The link has no styling (such as underline) to distinguish it from the surrounding text",
-       "html": "<a href=\"https://policies.google.com/privacy\" target=\"_blank\" rel=\"noopener\">Google Privacy Policy<span class=\"std-sr\"> (opens in a new tab)</span></a>"
-      },
-      {
-       "target": "a[target=\"_blank\"][rel=\"noopener\"]:nth-child(4)",
-       "summary": "Fix any of the following:\n  The link has insufficient color contrast of 1.48:1 with the surrounding text. (Minimum contrast is 3:1, link text: #c9671c, surrounding text: #666666)\n  The link has no styling (such as underline) to distinguish it from the surrounding text",
-       "html": "<a href=\"https://policies.google.com/terms\" target=\"_blank\" rel=\"noopener\">Terms of Service<span class=\"std-sr\"> (opens in a new tab)</span></a>"
-      },
-      {
-       "target": ".wp-block-paragraph:nth-child(11) > a[target=\"_blank\"][rel=\"noopener\"]:nth-child(1)",
-       "summary": "Fix any of the following:\n  The link has insufficient color contrast of 1.48:1 with the surrounding text. (Minimum contrast is 3:1, link text: #c9671c, surrounding text: #666666)\n  The link has no styling (such as underline) to distinguish it from the surrounding text",
-       "html": "<a href=\"https://policies.google.com/privacy\" target=\"_blank\" rel=\"noopener\">Privacy Policy<span class=\"std-sr\"> (opens in a new tab)</span></a>"
-      },
-      {
-       "target": ".wp-block-paragraph:nth-child(11) > a[target=\"_blank\"][rel=\"noopener\"]:nth-child(2)",
-       "summary": "Fix any of the following:\n  The link has insufficient color contrast of 1.48:1 with the surrounding text. (Minimum contrast is 3:1, link text: #c9671c, surrounding text: #666666)\n  The link has no styling (such as underline) to distinguish it from the surrounding text",
-       "html": "<a href=\"https://policies.google.com/technologies/partner-sites\" target=\"_blank\" rel=\"noopener\">how Google uses information from sites that use its services<span class=\"std-sr\"> (opens in a new tab)</"
-      },
-      {
-       "target": "li:nth-child(2) > a[target=\"_blank\"][rel=\"noopener\"]",
-       "summary": "Fix any of the following:\n  The link has insufficient color contrast of 1.48:1 with the surrounding text. (Minimum contrast is 3:1, link text: #c9671c, surrounding text: #666666)\n  The link has no styling (such as underline) to distinguish it from the surrounding text",
-       "html": "<a href=\"https://tools.google.com/dlpage/gaoptout\" target=\"_blank\" rel=\"noopener\">browser add-on<span class=\"std-sr\"> (opens in a new tab)</span></a>"
-      }
-     ]
-    }
-   ],
+   "violations": [],
    "needsReview": [
     {
      "id": "color-contrast",
@@ -149,76 +80,7 @@
    "title": "Cookie Policy - Empire Painting",
    "axe": "4.10.3",
    "passes": 41,
-   "violations": [
-    {
-     "id": "color-contrast",
-     "impact": "serious",
-     "help": "Elements must meet minimum color contrast ratio thresholds",
-     "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/color-contrast?application=playwright",
-     "count": 8,
-     "nodes": [
-      {
-       "target": "a[target=\"_blank\"][rel=\"noopener\"]:nth-child(3)",
-       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.86 (foreground color: #c9671c, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1",
-       "html": "<a href=\"https://policies.google.com/privacy\" target=\"_blank\" rel=\"noopener\">Google Privacy Policy<span class=\"std-sr\"> (opens in a new tab)</span></a>"
-      },
-      {
-       "target": "a[target=\"_blank\"][rel=\"noopener\"]:nth-child(4)",
-       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.86 (foreground color: #c9671c, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1",
-       "html": "<a href=\"https://policies.google.com/terms\" target=\"_blank\" rel=\"noopener\">Terms of Service<span class=\"std-sr\"> (opens in a new tab)</span></a>"
-      },
-      {
-       "target": ".wp-block-paragraph:nth-child(11) > a[target=\"_blank\"][rel=\"noopener\"]:nth-child(1)",
-       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.86 (foreground color: #c9671c, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1",
-       "html": "<a href=\"https://policies.google.com/privacy\" target=\"_blank\" rel=\"noopener\">Privacy Policy<span class=\"std-sr\"> (opens in a new tab)</span></a>"
-      },
-      {
-       "target": ".wp-block-paragraph:nth-child(11) > a[target=\"_blank\"][rel=\"noopener\"]:nth-child(2)",
-       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.86 (foreground color: #c9671c, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1",
-       "html": "<a href=\"https://policies.google.com/technologies/partner-sites\" target=\"_blank\" rel=\"noopener\">how Google uses information from sites that use its services<span class=\"std-sr\"> (opens in a new tab)</"
-      },
-      {
-       "target": "li:nth-child(2) > a[target=\"_blank\"][rel=\"noopener\"]",
-       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.86 (foreground color: #c9671c, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1",
-       "html": "<a href=\"https://tools.google.com/dlpage/gaoptout\" target=\"_blank\" rel=\"noopener\">browser add-on<span class=\"std-sr\"> (opens in a new tab)</span></a>"
-      }
-     ]
-    },
-    {
-     "id": "link-in-text-block",
-     "impact": "serious",
-     "help": "Links must be distinguishable without relying on color",
-     "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/link-in-text-block?application=playwright",
-     "count": 5,
-     "nodes": [
-      {
-       "target": "a[target=\"_blank\"][rel=\"noopener\"]:nth-child(3)",
-       "summary": "Fix any of the following:\n  The link has insufficient color contrast of 1.48:1 with the surrounding text. (Minimum contrast is 3:1, link text: #c9671c, surrounding text: #666666)\n  The link has no styling (such as underline) to distinguish it from the surrounding text",
-       "html": "<a href=\"https://policies.google.com/privacy\" target=\"_blank\" rel=\"noopener\">Google Privacy Policy<span class=\"std-sr\"> (opens in a new tab)</span></a>"
-      },
-      {
-       "target": "a[target=\"_blank\"][rel=\"noopener\"]:nth-child(4)",
-       "summary": "Fix any of the following:\n  The link has insufficient color contrast of 1.48:1 with the surrounding text. (Minimum contrast is 3:1, link text: #c9671c, surrounding text: #666666)\n  The link has no styling (such as underline) to distinguish it from the surrounding text",
-       "html": "<a href=\"https://policies.google.com/terms\" target=\"_blank\" rel=\"noopener\">Terms of Service<span class=\"std-sr\"> (opens in a new tab)</span></a>"
-      },
-      {
-       "target": ".wp-block-paragraph:nth-child(11) > a[target=\"_blank\"][rel=\"noopener\"]:nth-child(1)",
-       "summary": "Fix any of the following:\n  The link has insufficient color contrast of 1.48:1 with the surrounding text. (Minimum contrast is 3:1, link text: #c9671c, surrounding text: #666666)\n  The link has no styling (such as underline) to distinguish it from the surrounding text",
-       "html": "<a href=\"https://policies.google.com/privacy\" target=\"_blank\" rel=\"noopener\">Privacy Policy<span class=\"std-sr\"> (opens in a new tab)</span></a>"
-      },
-      {
-       "target": ".wp-block-paragraph:nth-child(11) > a[target=\"_blank\"][rel=\"noopener\"]:nth-child(2)",
-       "summary": "Fix any of the following:\n  The link has insufficient color contrast of 1.48:1 with the surrounding text. (Minimum contrast is 3:1, link text: #c9671c, surrounding text: #666666)\n  The link has no styling (such as underline) to distinguish it from the surrounding text",
-       "html": "<a href=\"https://policies.google.com/technologies/partner-sites\" target=\"_blank\" rel=\"noopener\">how Google uses information from sites that use its services<span class=\"std-sr\"> (opens in a new tab)</"
-      },
-      {
-       "target": "li:nth-child(2) > a[target=\"_blank\"][rel=\"noopener\"]",
-       "summary": "Fix any of the following:\n  The link has insufficient color contrast of 1.48:1 with the surrounding text. (Minimum contrast is 3:1, link text: #c9671c, surrounding text: #666666)\n  The link has no styling (such as underline) to distinguish it from the surrounding text",
-       "html": "<a href=\"https://tools.google.com/dlpage/gaoptout\" target=\"_blank\" rel=\"noopener\">browser add-on<span class=\"std-sr\"> (opens in a new tab)</span></a>"
-      }
-     ]
-    }
-   ],
+   "violations": [],
    "needsReview": [
     {
      "id": "color-contrast",
@@ -240,76 +102,7 @@
    "title": "Privacy Policy - Empire Painting",
    "axe": "4.10.3",
    "passes": 42,
-   "violations": [
-    {
-     "id": "color-contrast",
-     "impact": "serious",
-     "help": "Elements must meet minimum color contrast ratio thresholds",
-     "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/color-contrast?application=playwright",
-     "count": 9,
-     "nodes": [
-      {
-       "target": "a[target=\"_blank\"][rel=\"noopener\"]:nth-child(4)",
-       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.86 (foreground color: #c9671c, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1",
-       "html": "<a href=\"https://policies.google.com/privacy\" target=\"_blank\" rel=\"noopener\">Google Privacy Policy<span class=\"std-sr\"> (opens in a new tab)</span></a>"
-      },
-      {
-       "target": "a[target=\"_blank\"][rel=\"noopener\"]:nth-child(5)",
-       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.86 (foreground color: #c9671c, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1",
-       "html": "<a href=\"https://policies.google.com/terms\" target=\"_blank\" rel=\"noopener\">Terms of Service<span class=\"std-sr\"> (opens in a new tab)</span></a>"
-      },
-      {
-       "target": ".wp-block-paragraph:nth-child(8) > a[target=\"_blank\"][rel=\"noopener\"]:nth-child(1)",
-       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.86 (foreground color: #c9671c, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1",
-       "html": "<a href=\"https://policies.google.com/privacy\" target=\"_blank\" rel=\"noopener\">Google Privacy Policy<span class=\"std-sr\"> (opens in a new tab)</span></a>"
-      },
-      {
-       "target": ".wp-block-paragraph:nth-child(8) > a[target=\"_blank\"][rel=\"noopener\"]:nth-child(2)",
-       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.86 (foreground color: #c9671c, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1",
-       "html": "<a href=\"https://policies.google.com/terms\" target=\"_blank\" rel=\"noopener\">Terms of Service<span class=\"std-sr\"> (opens in a new tab)</span></a>"
-      },
-      {
-       "target": ".wp-block-paragraph:nth-child(15) > a[href$=\"cookie-policy/\"]",
-       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.86 (foreground color: #c9671c, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1",
-       "html": "<a href=\"/cookie-policy/\">Cookie Policy</a>"
-      }
-     ]
-    },
-    {
-     "id": "link-in-text-block",
-     "impact": "serious",
-     "help": "Links must be distinguishable without relying on color",
-     "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/link-in-text-block?application=playwright",
-     "count": 5,
-     "nodes": [
-      {
-       "target": "a[target=\"_blank\"][rel=\"noopener\"]:nth-child(4)",
-       "summary": "Fix any of the following:\n  The link has insufficient color contrast of 1.48:1 with the surrounding text. (Minimum contrast is 3:1, link text: #c9671c, surrounding text: #666666)\n  The link has no styling (such as underline) to distinguish it from the surrounding text",
-       "html": "<a href=\"https://policies.google.com/privacy\" target=\"_blank\" rel=\"noopener\">Google Privacy Policy<span class=\"std-sr\"> (opens in a new tab)</span></a>"
-      },
-      {
-       "target": "a[target=\"_blank\"][rel=\"noopener\"]:nth-child(5)",
-       "summary": "Fix any of the following:\n  The link has insufficient color contrast of 1.48:1 with the surrounding text. (Minimum contrast is 3:1, link text: #c9671c, surrounding text: #666666)\n  The link has no styling (such as underline) to distinguish it from the surrounding text",
-       "html": "<a href=\"https://policies.google.com/terms\" target=\"_blank\" rel=\"noopener\">Terms of Service<span class=\"std-sr\"> (opens in a new tab)</span></a>"
-      },
-      {
-       "target": ".wp-block-paragraph:nth-child(15) > a[href$=\"cookie-policy/\"]",
-       "summary": "Fix any of the following:\n  The link has insufficient color contrast of 1.48:1 with the surrounding text. (Minimum contrast is 3:1, link text: #c9671c, surrounding text: #666666)\n  The link has no styling (such as underline) to distinguish it from the surrounding text",
-       "html": "<a href=\"/cookie-policy/\">Cookie Policy</a>"
-      },
-      {
-       "target": ".wp-block-paragraph:nth-child(20) > a[href$=\"cookie-policy/\"]",
-       "summary": "Fix any of the following:\n  The link has insufficient color contrast of 1.48:1 with the surrounding text. (Minimum contrast is 3:1, link text: #c9671c, surrounding text: #666666)\n  The link has no styling (such as underline) to distinguish it from the surrounding text",
-       "html": "<a href=\"/cookie-policy/\">Cookie Policy</a>"
-      },
-      {
-       "target": "li:nth-child(3) > a[href$=\"cookie-policy/\"]",
-       "summary": "Fix any of the following:\n  The link has insufficient color contrast of 1.48:1 with the surrounding text. (Minimum contrast is 3:1, link text: #c9671c, surrounding text: #666666)\n  The link has no styling (such as underline) to distinguish it from the surrounding text",
-       "html": "<a href=\"/cookie-policy/\">Cookie Policy</a>"
-      }
-     ]
-    }
-   ],
+   "violations": [],
    "needsReview": [
     {
      "id": "color-contrast",
@@ -330,76 +123,7 @@
    "title": "Privacy Policy - Empire Painting",
    "axe": "4.10.3",
    "passes": 41,
-   "violations": [
-    {
-     "id": "color-contrast",
-     "impact": "serious",
-     "help": "Elements must meet minimum color contrast ratio thresholds",
-     "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/color-contrast?application=playwright",
-     "count": 9,
-     "nodes": [
-      {
-       "target": "a[target=\"_blank\"][rel=\"noopener\"]:nth-child(4)",
-       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.86 (foreground color: #c9671c, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1",
-       "html": "<a href=\"https://policies.google.com/privacy\" target=\"_blank\" rel=\"noopener\">Google Privacy Policy<span class=\"std-sr\"> (opens in a new tab)</span></a>"
-      },
-      {
-       "target": "a[target=\"_blank\"][rel=\"noopener\"]:nth-child(5)",
-       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.86 (foreground color: #c9671c, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1",
-       "html": "<a href=\"https://policies.google.com/terms\" target=\"_blank\" rel=\"noopener\">Terms of Service<span class=\"std-sr\"> (opens in a new tab)</span></a>"
-      },
-      {
-       "target": ".wp-block-paragraph:nth-child(8) > a[target=\"_blank\"][rel=\"noopener\"]:nth-child(1)",
-       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.86 (foreground color: #c9671c, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1",
-       "html": "<a href=\"https://policies.google.com/privacy\" target=\"_blank\" rel=\"noopener\">Google Privacy Policy<span class=\"std-sr\"> (opens in a new tab)</span></a>"
-      },
-      {
-       "target": ".wp-block-paragraph:nth-child(8) > a[target=\"_blank\"][rel=\"noopener\"]:nth-child(2)",
-       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.86 (foreground color: #c9671c, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1",
-       "html": "<a href=\"https://policies.google.com/terms\" target=\"_blank\" rel=\"noopener\">Terms of Service<span class=\"std-sr\"> (opens in a new tab)</span></a>"
-      },
-      {
-       "target": ".wp-block-paragraph:nth-child(15) > a[href$=\"cookie-policy/\"]",
-       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.86 (foreground color: #c9671c, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1",
-       "html": "<a href=\"/cookie-policy/\">Cookie Policy</a>"
-      }
-     ]
-    },
-    {
-     "id": "link-in-text-block",
-     "impact": "serious",
-     "help": "Links must be distinguishable without relying on color",
-     "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/link-in-text-block?application=playwright",
-     "count": 5,
-     "nodes": [
-      {
-       "target": "a[target=\"_blank\"][rel=\"noopener\"]:nth-child(4)",
-       "summary": "Fix any of the following:\n  The link has insufficient color contrast of 1.48:1 with the surrounding text. (Minimum contrast is 3:1, link text: #c9671c, surrounding text: #666666)\n  The link has no styling (such as underline) to distinguish it from the surrounding text",
-       "html": "<a href=\"https://policies.google.com/privacy\" target=\"_blank\" rel=\"noopener\">Google Privacy Policy<span class=\"std-sr\"> (opens in a new tab)</span></a>"
-      },
-      {
-       "target": "a[target=\"_blank\"][rel=\"noopener\"]:nth-child(5)",
-       "summary": "Fix any of the following:\n  The link has insufficient color contrast of 1.48:1 with the surrounding text. (Minimum contrast is 3:1, link text: #c9671c, surrounding text: #666666)\n  The link has no styling (such as underline) to distinguish it from the surrounding text",
-       "html": "<a href=\"https://policies.google.com/terms\" target=\"_blank\" rel=\"noopener\">Terms of Service<span class=\"std-sr\"> (opens in a new tab)</span></a>"
-      },
-      {
-       "target": ".wp-block-paragraph:nth-child(15) > a[href$=\"cookie-policy/\"]",
-       "summary": "Fix any of the following:\n  The link has insufficient color contrast of 1.48:1 with the surrounding text. (Minimum contrast is 3:1, link text: #c9671c, surrounding text: #666666)\n  The link has no styling (such as underline) to distinguish it from the surrounding text",
-       "html": "<a href=\"/cookie-policy/\">Cookie Policy</a>"
-      },
-      {
-       "target": ".wp-block-paragraph:nth-child(20) > a[href$=\"cookie-policy/\"]",
-       "summary": "Fix any of the following:\n  The link has insufficient color contrast of 1.48:1 with the surrounding text. (Minimum contrast is 3:1, link text: #c9671c, surrounding text: #666666)\n  The link has no styling (such as underline) to distinguish it from the surrounding text",
-       "html": "<a href=\"/cookie-policy/\">Cookie Policy</a>"
-      },
-      {
-       "target": "li:nth-child(3) > a[href$=\"cookie-policy/\"]",
-       "summary": "Fix any of the following:\n  The link has insufficient color contrast of 1.48:1 with the surrounding text. (Minimum contrast is 3:1, link text: #c9671c, surrounding text: #666666)\n  The link has no styling (such as underline) to distinguish it from the surrounding text",
-       "html": "<a href=\"/cookie-policy/\">Cookie Policy</a>"
-      }
-     ]
-    }
-   ],
+   "violations": [],
    "needsReview": [
     {
      "id": "color-contrast",
@@ -420,27 +144,7 @@
    "title": "Accessibility Statement - Empire Painting",
    "axe": "4.10.3",
    "passes": 42,
-   "violations": [
-    {
-     "id": "color-contrast",
-     "impact": "serious",
-     "help": "Elements must meet minimum color contrast ratio thresholds",
-     "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/color-contrast?application=playwright",
-     "count": 2,
-     "nodes": [
-      {
-       "target": "li:nth-child(1) > a[href=\"tel:+15307444804\"]",
-       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.86 (foreground color: #c9671c, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1",
-       "html": "<a href=\"tel:+15307444804\">(530) 744-4804</a>"
-      },
-      {
-       "target": ".wp-block-list:nth-child(12) > li:nth-child(2) > a[href=\"mailto:stevedempire@aol.com\"]",
-       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.86 (foreground color: #c9671c, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1",
-       "html": "<a href=\"mailto:stevedempire@aol.com\">stevedempire@aol.com</a>"
-      }
-     ]
-    }
-   ],
+   "violations": [],
    "needsReview": [
     {
      "id": "color-contrast",
@@ -461,27 +165,7 @@
    "title": "Accessibility Statement - Empire Painting",
    "axe": "4.10.3",
    "passes": 41,
-   "violations": [
-    {
-     "id": "color-contrast",
-     "impact": "serious",
-     "help": "Elements must meet minimum color contrast ratio thresholds",
-     "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/color-contrast?application=playwright",
-     "count": 2,
-     "nodes": [
-      {
-       "target": "li:nth-child(1) > a[href=\"tel:+15307444804\"]",
-       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.86 (foreground color: #c9671c, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1",
-       "html": "<a href=\"tel:+15307444804\">(530) 744-4804</a>"
-      },
-      {
-       "target": ".wp-block-list:nth-child(12) > li:nth-child(2) > a[href=\"mailto:stevedempire@aol.com\"]",
-       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.86 (foreground color: #c9671c, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1",
-       "html": "<a href=\"mailto:stevedempire@aol.com\">stevedempire@aol.com</a>"
-      }
-     ]
-    }
-   ],
+   "violations": [],
    "needsReview": [
     {
      "id": "color-contrast",

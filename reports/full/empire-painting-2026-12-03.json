@@ -1,0 +1,182 @@
+{
+ "date": "2026-12-03",
+ "site": "Empire Painting",
+ "base": "https://empirepaintingcompany.com/",
+ "source": "sitemap_index.xml",
+ "results": [
+  {
+   "url": "https://empirepaintingcompany.com/",
+   "path": "/",
+   "view": "phone",
+   "status": "ok",
+   "http": 200,
+   "title": "House Painters in Redding, CA | Empire Painting Company",
+   "axe": "4.10.3",
+   "passes": 50,
+   "violations": [],
+   "needsReview": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 4,
+     "reasons": [
+      "bgImage",
+      "elmPartiallyObscured"
+     ]
+    }
+   ]
+  },
+  {
+   "url": "https://empirepaintingcompany.com/",
+   "path": "/",
+   "view": "desktop",
+   "status": "ok",
+   "http": 200,
+   "title": "House Painters in Redding, CA | Empire Painting Company",
+   "axe": "4.10.3",
+   "passes": 49,
+   "violations": [],
+   "needsReview": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 11,
+     "reasons": [
+      "bgOverlap",
+      "bgImage",
+      "elmPartiallyObscured",
+      "elmPartiallyObscuring"
+     ]
+    }
+   ]
+  },
+  {
+   "url": "https://empirepaintingcompany.com/cookie-policy/",
+   "path": "/cookie-policy/",
+   "view": "phone",
+   "status": "ok",
+   "http": 200,
+   "title": "Cookie Policy - Empire Painting",
+   "axe": "4.10.3",
+   "passes": 42,
+   "violations": [],
+   "needsReview": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 1,
+     "reasons": [
+      "elmPartiallyObscuring"
+     ]
+    }
+   ]
+  },
+  {
+   "url": "https://empirepaintingcompany.com/cookie-policy/",
+   "path": "/cookie-policy/",
+   "view": "desktop",
+   "status": "ok",
+   "http": 200,
+   "title": "Cookie Policy - Empire Painting",
+   "axe": "4.10.3",
+   "passes": 41,
+   "violations": [],
+   "needsReview": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 7,
+     "reasons": [
+      "bgOverlap",
+      "elmPartiallyObscuring"
+     ]
+    }
+   ]
+  },
+  {
+   "url": "https://empirepaintingcompany.com/privacy-policy/",
+   "path": "/privacy-policy/",
+   "view": "phone",
+   "status": "ok",
+   "http": 200,
+   "title": "Privacy Policy - Empire Painting",
+   "axe": "4.10.3",
+   "passes": 42,
+   "violations": [],
+   "needsReview": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 1,
+     "reasons": [
+      "elmPartiallyObscuring"
+     ]
+    }
+   ]
+  },
+  {
+   "url": "https://empirepaintingcompany.com/privacy-policy/",
+   "path": "/privacy-policy/",
+   "view": "desktop",
+   "status": "ok",
+   "http": 200,
+   "title": "Privacy Policy - Empire Painting",
+   "axe": "4.10.3",
+   "passes": 41,
+   "violations": [],
+   "needsReview": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 6,
+     "reasons": [
+      "bgOverlap"
+     ]
+    }
+   ]
+  },
+  {
+   "url": "https://empirepaintingcompany.com/accessibility-statement/",
+   "path": "/accessibility-statement/",
+   "view": "phone",
+   "status": "ok",
+   "http": 200,
+   "title": "Accessibility Statement - Empire Painting",
+   "axe": "4.10.3",
+   "passes": 42,
+   "violations": [],
+   "needsReview": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 1,
+     "reasons": [
+      "elmPartiallyObscuring"
+     ]
+    }
+   ]
+  },
+  {
+   "url": "https://empirepaintingcompany.com/accessibility-statement/",
+   "path": "/accessibility-statement/",
+   "view": "desktop",
+   "status": "ok",
+   "http": 200,
+   "title": "Accessibility Statement - Empire Painting",
+   "axe": "4.10.3",
+   "passes": 41,
+   "violations": [],
+   "needsReview": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 7,
+     "reasons": [
+      "bgOverlap",
+      "elmPartiallyObscuring"
+     ]
+    }
+   ]
+  }
+ ]
+}
