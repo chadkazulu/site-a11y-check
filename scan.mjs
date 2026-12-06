@@ -1,4 +1,4 @@
-// Weekly accessibility scan (read-only) of the five home pages, with axe-core.
+// Weekly accessibility scan (read-only) of the managed sites' home pages, with axe-core.
 // Each page is opened as a logged-out visitor at phone and desktop size; delayed scripts are
 // triggered with a scroll, then axe runs the WCAG 2.0-2.2 A/AA rules plus axe best practices.
 // Writes reports/latest.json, reports/latest.md and a dated copy of each. Never changes a site.
@@ -12,6 +12,10 @@ const SITES = [
   ['White Bear Construction', 'https://whitebearconstruction.com/'],
   ['SBE Community Fund', 'https://sbecfund.org/'],
   ['Empire Painting', 'https://empirepaintingcompany.com/'],
+  ['Numa Financial', 'https://numafinancialservices.com/'],
+  ['MobileHomes4Less', 'https://mobilehomes4less.com/'],
+  ['Shasta Builds', 'https://shastabuilds.com/'],
+  ['Taste of Redding', 'https://tasteofredding.org/'],
 ];
 const TAGS = ['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa', 'best-practice'];
 const VIEWS = { phone: devices['Pixel 7'], desktop: { viewport: { width: 1366, height: 900 } } };
