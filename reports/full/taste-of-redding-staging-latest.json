@@ -1,0 +1,28 @@
+{
+ "date": "2026-12-06",
+ "site": "Taste of Redding (staging)",
+ "base": "https://staging.tasteofredding.org/",
+ "source": "no sitemap found; home page only",
+ "results": [
+  {
+   "url": "https://staging.tasteofredding.org/",
+   "path": "/",
+   "view": "phone",
+   "status": "blocked",
+   "http": 200,
+   "title": "One moment, please...",
+   "note": "HTTP 200; the host answered instead of the page (\"One moment, please...\")",
+   "retried": true
+  },
+  {
+   "url": "https://staging.tasteofredding.org/",
+   "path": "/",
+   "view": "desktop",
+   "status": "blocked",
+   "http": 200,
+   "title": "One moment, please...",
+   "note": "HTTP 200; the host answered instead of the page (\"One moment, please...\")",
+   "retried": true
+  }
+ ]
+}
