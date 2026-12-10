@@ -1,4 +1,4 @@
-# Full-site accessibility scan (axe-core): The Trade School, 2026-12-02
+# Full-site accessibility scan (axe-core): The Trade School, 2026-12-10
 
 22 pages from sitemap_index.xml, each at phone (Pixel 7) and desktop (1366 px), logged out. WCAG 2.0-2.2 A/AA plus axe best practices. Read-only.
 
@@ -7,7 +7,7 @@
 | Page | Phone | Desktop | Needs review (phone / desktop) |
 |---|---|---|---|
 | /fast-track-core-premieres/ | Clean | Clean | 1 / 5 |
-| /2026-has-arrived/ | Clean | Clean | 0 / 4 |
+| /2026-has-arrived/ | Clean | Clean | 0 / 5 |
 | /quarters-arrive-at-the-trade-school-2024/ | Clean | Clean | 0 / 0 |
 | /redding-rancheria-awards-trade-school/ | Clean | Clean | 1 / 5 |
 | /registration-for-2027-now-open/ | Clean | Clean | 1 / 6 |

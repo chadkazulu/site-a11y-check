@@ -1,0 +1,850 @@
+{
+ "date": "2026-12-10",
+ "site": "The Trade School",
+ "base": "https://thetradeschool.org/",
+ "source": "sitemap_index.xml",
+ "results": [
+  {
+   "url": "https://thetradeschool.org/fast-track-core-premieres/",
+   "path": "/fast-track-core-premieres/",
+   "view": "phone",
+   "status": "ok",
+   "http": 200,
+   "title": "Fast Track Core Premieres - The Trade School",
+   "axe": "4.10.3",
+   "passes": 42,
+   "violations": [],
+   "needsReview": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 1,
+     "reasons": [
+      "elmPartiallyObscuring"
+     ]
+    }
+   ]
+  },
+  {
+   "url": "https://thetradeschool.org/fast-track-core-premieres/",
+   "path": "/fast-track-core-premieres/",
+   "view": "desktop",
+   "status": "ok",
+   "http": 200,
+   "title": "Fast Track Core Premieres - The Trade School",
+   "axe": "4.10.3",
+   "passes": 43,
+   "violations": [],
+   "needsReview": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 5,
+     "reasons": [
+      "pseudoContent",
+      "elmPartiallyObscuring"
+     ]
+    }
+   ]
+  },
+  {
+   "url": "https://thetradeschool.org/2026-has-arrived/",
+   "path": "/2026-has-arrived/",
+   "view": "phone",
+   "status": "ok",
+   "http": 200,
+   "title": "2026 Has Arrived - The Trade School",
+   "axe": "4.10.3",
+   "passes": 42,
+   "violations": [],
+   "needsReview": []
+  },
+  {
+   "url": "https://thetradeschool.org/2026-has-arrived/",
+   "path": "/2026-has-arrived/",
+   "view": "desktop",
+   "status": "ok",
+   "http": 200,
+   "title": "2026 Has Arrived - The Trade School",
+   "axe": "4.10.3",
+   "passes": 43,
+   "violations": [],
+   "needsReview": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 5,
+     "reasons": [
+      "pseudoContent"
+     ]
+    }
+   ]
+  },
+  {
+   "url": "https://thetradeschool.org/quarters-arrive-at-the-trade-school-2024/",
+   "path": "/quarters-arrive-at-the-trade-school-2024/",
+   "view": "phone",
+   "status": "ok",
+   "http": 200,
+   "title": "Quarters Arrive at the Trade School 2024 - The Trade School",
+   "axe": "4.10.3",
+   "passes": 42,
+   "violations": [],
+   "needsReview": []
+  },
+  {
+   "url": "https://thetradeschool.org/quarters-arrive-at-the-trade-school-2024/",
+   "path": "/quarters-arrive-at-the-trade-school-2024/",
+   "view": "desktop",
+   "status": "ok",
+   "http": 200,
+   "title": "Quarters Arrive at the Trade School 2024 - The Trade School",
+   "axe": "4.10.3",
+   "passes": 43,
+   "violations": [],
+   "needsReview": []
+  },
+  {
+   "url": "https://thetradeschool.org/redding-rancheria-awards-trade-school/",
+   "path": "/redding-rancheria-awards-trade-school/",
+   "view": "phone",
+   "status": "ok",
+   "http": 200,
+   "title": "Redding Rancheria Awards Trade School - The Trade School",
+   "axe": "4.10.3",
+   "passes": 42,
+   "violations": [],
+   "needsReview": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 1,
+     "reasons": [
+      "elmPartiallyObscuring"
+     ]
+    }
+   ]
+  },
+  {
+   "url": "https://thetradeschool.org/redding-rancheria-awards-trade-school/",
+   "path": "/redding-rancheria-awards-trade-school/",
+   "view": "desktop",
+   "status": "ok",
+   "http": 200,
+   "title": "Redding Rancheria Awards Trade School - The Trade School",
+   "axe": "4.10.3",
+   "passes": 43,
+   "violations": [],
+   "needsReview": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 5,
+     "reasons": [
+      "pseudoContent",
+      "elmPartiallyObscuring"
+     ]
+    }
+   ]
+  },
+  {
+   "url": "https://thetradeschool.org/registration-for-2027-now-open/",
+   "path": "/registration-for-2027-now-open/",
+   "view": "phone",
+   "status": "ok",
+   "http": 200,
+   "title": "Registration for 2027 Now Open - The Trade School",
+   "axe": "4.10.3",
+   "passes": 42,
+   "violations": [],
+   "needsReview": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 1,
+     "reasons": [
+      "elmPartiallyObscuring"
+     ]
+    }
+   ]
+  },
+  {
+   "url": "https://thetradeschool.org/registration-for-2027-now-open/",
+   "path": "/registration-for-2027-now-open/",
+   "view": "desktop",
+   "status": "ok",
+   "http": 200,
+   "title": "Registration for 2027 Now Open - The Trade School",
+   "axe": "4.10.3",
+   "passes": 43,
+   "violations": [],
+   "needsReview": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 6,
+     "reasons": [
+      "pseudoContent",
+      "elmPartiallyObscuring"
+     ]
+    }
+   ]
+  },
+  {
+   "url": "https://thetradeschool.org/",
+   "path": "/",
+   "view": "phone",
+   "status": "ok",
+   "http": 200,
+   "title": "Construction Trade School in Redding, CA - The Trade School",
+   "axe": "4.10.3",
+   "passes": 43,
+   "violations": [],
+   "needsReview": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 15,
+     "reasons": [
+      "bgImage",
+      "elmPartiallyObscuring"
+     ]
+    }
+   ]
+  },
+  {
+   "url": "https://thetradeschool.org/",
+   "path": "/",
+   "view": "desktop",
+   "status": "ok",
+   "http": 200,
+   "title": "Construction Trade School in Redding, CA - The Trade School",
+   "axe": "4.10.3",
+   "passes": 44,
+   "violations": [],
+   "needsReview": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 15,
+     "reasons": [
+      "bgImage",
+      "elmPartiallyObscuring"
+     ]
+    }
+   ]
+  },
+  {
+   "url": "https://thetradeschool.org/contact-us/",
+   "path": "/contact-us/",
+   "view": "phone",
+   "status": "ok",
+   "http": 200,
+   "title": "Contact Us - The Trade School",
+   "axe": "4.10.3",
+   "passes": 48,
+   "violations": [],
+   "needsReview": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 1,
+     "reasons": [
+      "elmPartiallyObscuring"
+     ]
+    }
+   ]
+  },
+  {
+   "url": "https://thetradeschool.org/contact-us/",
+   "path": "/contact-us/",
+   "view": "desktop",
+   "status": "ok",
+   "http": 200,
+   "title": "Contact Us - The Trade School",
+   "axe": "4.10.3",
+   "passes": 49,
+   "violations": [],
+   "needsReview": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 2,
+     "reasons": [
+      "elmPartiallyObscured",
+      "elmPartiallyObscuring"
+     ]
+    }
+   ]
+  },
+  {
+   "url": "https://thetradeschool.org/frequently-asked-questions/",
+   "path": "/frequently-asked-questions/",
+   "view": "phone",
+   "status": "ok",
+   "http": 200,
+   "title": "Frequently Asked Questions - The Trade School",
+   "axe": "4.10.3",
+   "passes": 47,
+   "violations": [],
+   "needsReview": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 1,
+     "reasons": [
+      "elmPartiallyObscuring"
+     ]
+    }
+   ]
+  },
+  {
+   "url": "https://thetradeschool.org/frequently-asked-questions/",
+   "path": "/frequently-asked-questions/",
+   "view": "desktop",
+   "status": "ok",
+   "http": 200,
+   "title": "Frequently Asked Questions - The Trade School",
+   "axe": "4.10.3",
+   "passes": 48,
+   "violations": [],
+   "needsReview": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 1,
+     "reasons": [
+      "elmPartiallyObscuring"
+     ]
+    }
+   ]
+  },
+  {
+   "url": "https://thetradeschool.org/accessibility-statement/",
+   "path": "/accessibility-statement/",
+   "view": "phone",
+   "status": "ok",
+   "http": 200,
+   "title": "Accessibility Statement - The Trade School",
+   "axe": "4.10.3",
+   "passes": 43,
+   "violations": [],
+   "needsReview": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 1,
+     "reasons": [
+      "elmPartiallyObscuring"
+     ]
+    }
+   ]
+  },
+  {
+   "url": "https://thetradeschool.org/accessibility-statement/",
+   "path": "/accessibility-statement/",
+   "view": "desktop",
+   "status": "ok",
+   "http": 200,
+   "title": "Accessibility Statement - The Trade School",
+   "axe": "4.10.3",
+   "passes": 44,
+   "violations": [],
+   "needsReview": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 1,
+     "reasons": [
+      "elmPartiallyObscuring"
+     ]
+    }
+   ]
+  },
+  {
+   "url": "https://thetradeschool.org/privacy-policy/",
+   "path": "/privacy-policy/",
+   "view": "phone",
+   "status": "ok",
+   "http": 200,
+   "title": "Privacy Policy - The Trade School",
+   "axe": "4.10.3",
+   "passes": 43,
+   "violations": [],
+   "needsReview": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 1,
+     "reasons": [
+      "elmPartiallyObscuring"
+     ]
+    }
+   ]
+  },
+  {
+   "url": "https://thetradeschool.org/privacy-policy/",
+   "path": "/privacy-policy/",
+   "view": "desktop",
+   "status": "ok",
+   "http": 200,
+   "title": "Privacy Policy - The Trade School",
+   "axe": "4.10.3",
+   "passes": 44,
+   "violations": [],
+   "needsReview": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 1,
+     "reasons": [
+      "elmPartiallyObscuring"
+     ]
+    }
+   ]
+  },
+  {
+   "url": "https://thetradeschool.org/cookie-policy/",
+   "path": "/cookie-policy/",
+   "view": "phone",
+   "status": "ok",
+   "http": 200,
+   "title": "Cookie Policy - The Trade School",
+   "axe": "4.10.3",
+   "passes": 43,
+   "violations": [],
+   "needsReview": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 1,
+     "reasons": [
+      "elmPartiallyObscuring"
+     ]
+    }
+   ]
+  },
+  {
+   "url": "https://thetradeschool.org/cookie-policy/",
+   "path": "/cookie-policy/",
+   "view": "desktop",
+   "status": "ok",
+   "http": 200,
+   "title": "Cookie Policy - The Trade School",
+   "axe": "4.10.3",
+   "passes": 44,
+   "violations": [],
+   "needsReview": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 1,
+     "reasons": [
+      "elmPartiallyObscuring"
+     ]
+    }
+   ]
+  },
+  {
+   "url": "https://thetradeschool.org/news/",
+   "path": "/news/",
+   "view": "phone",
+   "status": "ok",
+   "http": 200,
+   "title": "News - The Trade School",
+   "axe": "4.10.3",
+   "passes": 43,
+   "violations": [],
+   "needsReview": []
+  },
+  {
+   "url": "https://thetradeschool.org/news/",
+   "path": "/news/",
+   "view": "desktop",
+   "status": "ok",
+   "http": 200,
+   "title": "News - The Trade School",
+   "axe": "4.10.3",
+   "passes": 44,
+   "violations": [],
+   "needsReview": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 1,
+     "reasons": [
+      "elmPartiallyObscuring"
+     ]
+    }
+   ]
+  },
+  {
+   "url": "https://thetradeschool.org/programs/",
+   "path": "/programs/",
+   "view": "phone",
+   "status": "ok",
+   "http": 200,
+   "title": "Evening Trade Classes in Redding, CA - The Trade School",
+   "axe": "4.10.3",
+   "passes": 43,
+   "violations": [],
+   "needsReview": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 1,
+     "reasons": [
+      "elmPartiallyObscuring"
+     ]
+    }
+   ]
+  },
+  {
+   "url": "https://thetradeschool.org/programs/",
+   "path": "/programs/",
+   "view": "desktop",
+   "status": "ok",
+   "http": 200,
+   "title": "Evening Trade Classes in Redding, CA - The Trade School",
+   "axe": "4.10.3",
+   "passes": 44,
+   "violations": [],
+   "needsReview": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 1,
+     "reasons": [
+      "elmPartiallyObscuring"
+     ]
+    }
+   ]
+  },
+  {
+   "url": "https://thetradeschool.org/hvac/",
+   "path": "/hvac/",
+   "view": "phone",
+   "status": "ok",
+   "http": 200,
+   "title": "HVAC/R Training in Redding, CA - The Trade School",
+   "axe": "4.10.3",
+   "passes": 43,
+   "violations": [],
+   "needsReview": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 1,
+     "reasons": [
+      "elmPartiallyObscuring"
+     ]
+    }
+   ]
+  },
+  {
+   "url": "https://thetradeschool.org/hvac/",
+   "path": "/hvac/",
+   "view": "desktop",
+   "status": "ok",
+   "http": 200,
+   "title": "HVAC/R Training in Redding, CA - The Trade School",
+   "axe": "4.10.3",
+   "passes": 44,
+   "violations": [],
+   "needsReview": []
+  },
+  {
+   "url": "https://thetradeschool.org/core/",
+   "path": "/core/",
+   "view": "phone",
+   "status": "ok",
+   "http": 200,
+   "title": "NCCER Core Training in Redding, CA - The Trade School",
+   "axe": "4.10.3",
+   "passes": 43,
+   "violations": [],
+   "needsReview": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 1,
+     "reasons": [
+      "elmPartiallyObscuring"
+     ]
+    }
+   ]
+  },
+  {
+   "url": "https://thetradeschool.org/core/",
+   "path": "/core/",
+   "view": "desktop",
+   "status": "ok",
+   "http": 200,
+   "title": "NCCER Core Training in Redding, CA - The Trade School",
+   "axe": "4.10.3",
+   "passes": 44,
+   "violations": [],
+   "needsReview": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 1,
+     "reasons": [
+      "elmPartiallyObscuring"
+     ]
+    }
+   ]
+  },
+  {
+   "url": "https://thetradeschool.org/electrical/",
+   "path": "/electrical/",
+   "view": "phone",
+   "status": "ok",
+   "http": 200,
+   "title": "Electrician Training in Redding, CA - The Trade School",
+   "axe": "4.10.3",
+   "passes": 43,
+   "violations": [],
+   "needsReview": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 1,
+     "reasons": [
+      "elmPartiallyObscuring"
+     ]
+    }
+   ]
+  },
+  {
+   "url": "https://thetradeschool.org/electrical/",
+   "path": "/electrical/",
+   "view": "desktop",
+   "status": "ok",
+   "http": 200,
+   "title": "Electrician Training in Redding, CA - The Trade School",
+   "axe": "4.10.3",
+   "passes": 44,
+   "violations": [],
+   "needsReview": []
+  },
+  {
+   "url": "https://thetradeschool.org/plumbing/",
+   "path": "/plumbing/",
+   "view": "phone",
+   "status": "ok",
+   "http": 200,
+   "title": "Plumbing Training in Redding, CA - The Trade School",
+   "axe": "4.10.3",
+   "passes": 43,
+   "violations": [],
+   "needsReview": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 1,
+     "reasons": [
+      "elmPartiallyObscuring"
+     ]
+    }
+   ]
+  },
+  {
+   "url": "https://thetradeschool.org/plumbing/",
+   "path": "/plumbing/",
+   "view": "desktop",
+   "status": "ok",
+   "http": 200,
+   "title": "Plumbing Training in Redding, CA - The Trade School",
+   "axe": "4.10.3",
+   "passes": 44,
+   "violations": [],
+   "needsReview": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 1,
+     "reasons": [
+      "elmPartiallyObscuring"
+     ]
+    }
+   ]
+  },
+  {
+   "url": "https://thetradeschool.org/carpentry/",
+   "path": "/carpentry/",
+   "view": "phone",
+   "status": "ok",
+   "http": 200,
+   "title": "Carpentry Training in Redding, CA - The Trade School",
+   "axe": "4.10.3",
+   "passes": 43,
+   "violations": [],
+   "needsReview": []
+  },
+  {
+   "url": "https://thetradeschool.org/carpentry/",
+   "path": "/carpentry/",
+   "view": "desktop",
+   "status": "ok",
+   "http": 200,
+   "title": "Carpentry Training in Redding, CA - The Trade School",
+   "axe": "4.10.3",
+   "passes": 44,
+   "violations": [],
+   "needsReview": []
+  },
+  {
+   "url": "https://thetradeschool.org/non-discrimination-policy/",
+   "path": "/non-discrimination-policy/",
+   "view": "phone",
+   "status": "ok",
+   "http": 200,
+   "title": "Non-Discrimination Policy - The Trade School",
+   "axe": "4.10.3",
+   "passes": 43,
+   "violations": [],
+   "needsReview": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 1,
+     "reasons": [
+      "elmPartiallyObscuring"
+     ]
+    }
+   ]
+  },
+  {
+   "url": "https://thetradeschool.org/non-discrimination-policy/",
+   "path": "/non-discrimination-policy/",
+   "view": "desktop",
+   "status": "ok",
+   "http": 200,
+   "title": "Non-Discrimination Policy - The Trade School",
+   "axe": "4.10.3",
+   "passes": 44,
+   "violations": [],
+   "needsReview": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 1,
+     "reasons": [
+      "elmPartiallyObscuring"
+     ]
+    }
+   ]
+  },
+  {
+   "url": "https://thetradeschool.org/events/",
+   "path": "/events/",
+   "view": "phone",
+   "status": "ok",
+   "http": 200,
+   "title": "Trade School Enrollment in Redding, CA - The Trade School",
+   "axe": "4.10.3",
+   "passes": 43,
+   "violations": [],
+   "needsReview": []
+  },
+  {
+   "url": "https://thetradeschool.org/events/",
+   "path": "/events/",
+   "view": "desktop",
+   "status": "ok",
+   "http": 200,
+   "title": "Trade School Enrollment in Redding, CA - The Trade School",
+   "axe": "4.10.3",
+   "passes": 44,
+   "violations": [],
+   "needsReview": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 1,
+     "reasons": [
+      "elmPartiallyObscuring"
+     ]
+    }
+   ]
+  },
+  {
+   "url": "https://thetradeschool.org/vision/",
+   "path": "/vision/",
+   "view": "phone",
+   "status": "ok",
+   "http": 200,
+   "title": "Vision - The Trade School",
+   "axe": "4.10.3",
+   "passes": 43,
+   "violations": [],
+   "needsReview": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 2,
+     "reasons": [
+      "bgImage",
+      "elmPartiallyObscuring"
+     ]
+    }
+   ]
+  },
+  {
+   "url": "https://thetradeschool.org/vision/",
+   "path": "/vision/",
+   "view": "desktop",
+   "status": "ok",
+   "http": 200,
+   "title": "Vision - The Trade School",
+   "axe": "4.10.3",
+   "passes": 44,
+   "violations": [],
+   "needsReview": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 2,
+     "reasons": [
+      "bgImage",
+      "elmPartiallyObscuring"
+     ]
+    }
+   ]
+  },
+  {
+   "url": "https://thetradeschool.org/testimonials/",
+   "path": "/testimonials/",
+   "view": "phone",
+   "status": "ok",
+   "http": 200,
+   "title": "Testimonials - The Trade School",
+   "axe": "4.10.3",
+   "passes": 46,
+   "violations": [],
+   "needsReview": []
+  },
+  {
+   "url": "https://thetradeschool.org/testimonials/",
+   "path": "/testimonials/",
+   "view": "desktop",
+   "status": "ok",
+   "http": 200,
+   "title": "Testimonials - The Trade School",
+   "axe": "4.10.3",
+   "passes": 47,
+   "violations": [],
+   "needsReview": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 1,
+     "reasons": [
+      "elmPartiallyObscuring"
+     ]
+    }
+   ]
+  }
+ ]
+}

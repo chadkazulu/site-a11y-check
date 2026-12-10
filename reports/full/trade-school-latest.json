@@ -1,5 +1,5 @@
 {
- "date": "2026-12-02",
+ "date": "2026-12-10",
  "site": "The Trade School",
  "base": "https://thetradeschool.org/",
  "source": "sitemap_index.xml",
@@ -73,7 +73,7 @@
     {
      "id": "color-contrast",
      "impact": "serious",
-     "count": 4,
+     "count": 5,
      "reasons": [
       "pseudoContent"
      ]
