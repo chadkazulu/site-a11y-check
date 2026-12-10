@@ -1,5 +1,5 @@
 {
- "date": "2026-12-02",
+ "date": "2026-12-10",
  "results": [
   {
    "site": "Empire Drywall",
@@ -229,6 +229,808 @@
       "bgImage",
       "elmPartiallyObscured",
       "elmPartiallyObscuring"
+     ]
+    }
+   ]
+  },
+  {
+   "site": "Numa Financial",
+   "url": "https://numafinancialservices.com/",
+   "view": "phone",
+   "status": "ok",
+   "http": 200,
+   "title": "Numa Financial Services - Bookkeeping and Payroll in Redding, CA",
+   "axe": "4.10.3",
+   "passes": 48,
+   "violations": [
+    {
+     "id": "heading-order",
+     "impact": "moderate",
+     "help": "Heading levels should only increase by one",
+     "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/heading-order?application=playwright",
+     "count": 1,
+     "nodes": [
+      {
+       "target": ".et_pb_blurb_0 > .et_pb_blurb_content > .et_pb_blurb_container > h3",
+       "summary": "Fix any of the following:\n  Heading order invalid",
+       "html": "<h3 class=\"et_pb_module_header\">Accounting</h3>"
+      }
+     ]
+    }
+   ],
+   "needsReview": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 5,
+     "reasons": [
+      "bgImage",
+      "unknown",
+      "elmPartiallyObscuring"
+     ]
+    }
+   ]
+  },
+  {
+   "site": "Numa Financial",
+   "url": "https://numafinancialservices.com/",
+   "view": "desktop",
+   "status": "ok",
+   "http": 200,
+   "title": "Numa Financial Services - Bookkeeping and Payroll in Redding, CA",
+   "axe": "4.10.3",
+   "passes": 47,
+   "violations": [],
+   "needsReview": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 9,
+     "reasons": [
+      "bgOverlap",
+      "bgImage",
+      "elmPartiallyObscuring"
+     ]
+    }
+   ]
+  },
+  {
+   "site": "MobileHomes4Less",
+   "url": "https://mobilehomes4less.com/",
+   "view": "phone",
+   "status": "ok",
+   "http": 200,
+   "title": "MobileHomes4Less | Find your perfect home today",
+   "axe": "4.10.3",
+   "passes": 31,
+   "violations": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/color-contrast?application=playwright",
+     "count": 12,
+     "nodes": [
+      {
+       "target": ".et_first_mobile_item > a[aria-current=\"page\"][href$=\"mobilehomes4less.com/\"]",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.73 (foreground color: #ffffff, background color: #d76037, font size: 10.5pt (14px), font weight: bold). Expected contrast ratio of 4.5:1",
+       "html": "<a href=\"https://mobilehomes4less.com/\" aria-current=\"page\">HOME</a>"
+      },
+      {
+       "target": "a[href=\"tel:5305281400\"]",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.47 (foreground color: #2ea3f2, background color: #f3f3f3, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1",
+       "html": "<a href=\"tel:5305281400\">Contact us today</a>"
+      },
+      {
+       "target": ".et_pb_button_one",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 1.84 (foreground color: #ffffff, background color: #f3b41b, font size: 15.0pt (20px), font weight: normal). Expected contrast ratio of 4.5:1",
+       "html": "<a class=\"et_pb_button et_pb_button_one et_pb_bg_layout_light dsm-none \" href=\"https://mobilehomes4less.com/contact-us/\" data-dsm-lightbox-id=\"dsm_button_one_lightbox dsm_button_0\">Contact Us Today</a"
+      },
+      {
+       "target": ".et_pb_text_13 > .et_pb_text_inner > h2",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 1.84 (foreground color: #ffffff, background color: #f3b41b, font size: 30.0pt (40px), font weight: bold). Expected contrast ratio of 3:1",
+       "html": "<h2>10</h2>"
+      },
+      {
+       "target": ".et_pb_text_13 > .et_pb_text_inner > h5",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 1.84 (foreground color: #ffffff, background color: #f3b41b, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1",
+       "html": "<h5>New</h5>"
+      }
+     ]
+    },
+    {
+     "id": "heading-order",
+     "impact": "moderate",
+     "help": "Heading levels should only increase by one",
+     "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/heading-order?application=playwright",
+     "count": 8,
+     "nodes": [
+      {
+       "target": ".et_pb_blurb_0 > .et_pb_blurb_content > .et_pb_blurb_container > h4",
+       "summary": "Fix any of the following:\n  Heading order invalid",
+       "html": "<h4 class=\"et_pb_module_header\"><span>A Place To Call Your Own</span></h4>"
+      },
+      {
+       "target": ".et_pb_text_12 > .et_pb_text_inner > h5",
+       "summary": "Fix any of the following:\n  Heading order invalid",
+       "html": "<h5>Homes</h5>"
+      },
+      {
+       "target": ".et_pb_text_13 > .et_pb_text_inner > h5",
+       "summary": "Fix any of the following:\n  Heading order invalid",
+       "html": "<h5>New</h5>"
+      },
+      {
+       "target": ".et_pb_text_14 > .et_pb_text_inner > h5",
+       "summary": "Fix any of the following:\n  Heading order invalid",
+       "html": "<h5>Hot Offer</h5>"
+      },
+      {
+       "target": ".et_pb_text_15 > .et_pb_text_inner > h5",
+       "summary": "Fix any of the following:\n  Heading order invalid",
+       "html": "<h5>Featured Homes</h5>"
+      }
+     ]
+    },
+    {
+     "id": "landmark-one-main",
+     "impact": "moderate",
+     "help": "Document should have one main landmark",
+     "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/landmark-one-main?application=playwright",
+     "count": 1,
+     "nodes": [
+      {
+       "target": "html",
+       "summary": "Fix all of the following:\n  Document does not have a main landmark",
+       "html": "<html lang=\"en-US\" class=\"js\">"
+      }
+     ]
+    },
+    {
+     "id": "link-in-text-block",
+     "impact": "serious",
+     "help": "Links must be distinguishable without relying on color",
+     "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/link-in-text-block?application=playwright",
+     "count": 1,
+     "nodes": [
+      {
+       "target": "a[href=\"tel:5305281400\"]",
+       "summary": "Fix any of the following:\n  The link has insufficient color contrast of 2.08:1 with the surrounding text. (Minimum contrast is 3:1, link text: #2ea3f2, surrounding text: #666666)\n  The link has no styling (such as underline) to distinguish it from the surrounding text",
+       "html": "<a href=\"tel:5305281400\">Contact us today</a>"
+      }
+     ]
+    },
+    {
+     "id": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/link-name?application=playwright",
+     "count": 2,
+     "nodes": [
+      {
+       "target": ".et-pb-arrow-prev",
+       "summary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute",
+       "html": "<a class=\"et-pb-arrow-prev\" href=\"#\"><span>Previous</span></a>"
+      },
+      {
+       "target": ".et-pb-arrow-next",
+       "summary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute",
+       "html": "<a class=\"et-pb-arrow-next\" href=\"#\"><span>Next</span></a>"
+      }
+     ]
+    },
+    {
+     "id": "meta-viewport",
+     "impact": "critical",
+     "help": "Zooming and scaling must not be disabled",
+     "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/meta-viewport?application=playwright",
+     "count": 1,
+     "nodes": [
+      {
+       "target": "meta[name=\"viewport\"]",
+       "summary": "Fix any of the following:\n  user-scalable on <meta> tag disables zooming on mobile devices",
+       "html": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0\">"
+      }
+     ]
+    },
+    {
+     "id": "page-has-heading-one",
+     "impact": "moderate",
+     "help": "Page should contain a level-one heading",
+     "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/page-has-heading-one?application=playwright",
+     "count": 1,
+     "nodes": [
+      {
+       "target": "html",
+       "summary": "Fix all of the following:\n  Page must have a level-one heading",
+       "html": "<html lang=\"en-US\" class=\"js\">"
+      }
+     ]
+    },
+    {
+     "id": "region",
+     "impact": "moderate",
+     "help": "All page content should be contained by landmarks",
+     "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/region?application=playwright",
+     "count": 10,
+     "nodes": [
+      {
+       "target": ".et_pb_column_0",
+       "summary": "Fix any of the following:\n  Some page content is not contained by landmarks",
+       "html": "<div class=\"et_pb_column et_pb_column_1_4 et_pb_column_0  et_pb_css_mix_blend_mode_passthrough\"><div class=\"et_pb_module et_pb_text et_pb_text_0  et_pb_text_align_left et_pb_bg_layout_light\"><div clas"
+      },
+      {
+       "target": ".dsm-typing",
+       "summary": "Fix any of the following:\n  Some page content is not contained by landmarks",
+       "html": "<span class=\"dsm-typing\" data-dsm-typing-cursor=\"|\" data-dsm-typing-strings=\"Open M-F 8:00am to 4:00pm | Call 530-528-1400 | Find Your Dream Home \" data-dsm-typing-speed=\"100ms\" data-dsm-typing-backsp"
+      },
+      {
+       "target": ".et_pb_slide_0",
+       "summary": "Fix any of the following:\n  Some page content is not contained by landmarks",
+       "html": "<div class=\"et_pb_slide et_pb_slide_0 et_clickable et_pb_bg_layout_dark et_pb_media_alignment_center et_pb_slider_with_overlay et-pb-active-slide\" data-slide-id=\"et_pb_slide_0\">"
+      },
+      {
+       "target": ".et-pb-controllers",
+       "summary": "Fix any of the following:\n  Some page content is not contained by landmarks",
+       "html": "<div class=\"et-pb-controllers\"><a href=\"#\" class=\"et-pb-active-control\">1</a><a href=\"#\">2</a></div>"
+      },
+      {
+       "target": ".et_pb_section_3",
+       "summary": "Fix any of the following:\n  Some page content is not contained by landmarks",
+       "html": "<div class=\"et_pb_section et_pb_section_3 et_pb_with_background et_section_regular\">"
+      }
+     ]
+    },
+    {
+     "id": "target-size",
+     "impact": "serious",
+     "help": "All touch targets must be 24px large, or leave sufficient space",
+     "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/target-size?application=playwright",
+     "count": 2,
+     "nodes": [
+      {
+       "target": ".et-pb-active-control",
+       "summary": "Fix any of the following:\n  Target has insufficient size (7px by 7px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 10px instead of at least 24px.",
+       "html": "<a href=\"#\" class=\"et-pb-active-control\">1</a>"
+      },
+      {
+       "target": ".et-pb-controllers > a[href=\"#\"]:nth-child(2)",
+       "summary": "Fix any of the following:\n  Target has insufficient size (7px by 7px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 10px instead of at least 24px.",
+       "html": "<a href=\"#\">2</a>"
+      }
+     ]
+    }
+   ],
+   "needsReview": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 20,
+     "reasons": [
+      "bgImage",
+      "elmPartiallyObscuring",
+      "shortTextContent"
+     ]
+    }
+   ]
+  },
+  {
+   "site": "MobileHomes4Less",
+   "url": "https://mobilehomes4less.com/",
+   "view": "desktop",
+   "status": "ok",
+   "http": 200,
+   "title": "MobileHomes4Less | Find your perfect home today",
+   "axe": "4.10.3",
+   "passes": 36,
+   "violations": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/color-contrast?application=playwright",
+     "count": 11,
+     "nodes": [
+      {
+       "target": "a[href=\"tel:5305281400\"]",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.47 (foreground color: #2ea3f2, background color: #f3f3f3, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1",
+       "html": "<a href=\"tel:5305281400\">Contact us today</a>"
+      },
+      {
+       "target": ".et_pb_button_one",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 1.84 (foreground color: #ffffff, background color: #f3b41b, font size: 15.0pt (20px), font weight: normal). Expected contrast ratio of 4.5:1",
+       "html": "<a class=\"et_pb_button et_pb_button_one et_pb_bg_layout_light dsm-none \" href=\"https://mobilehomes4less.com/contact-us/\" data-dsm-lightbox-id=\"dsm_button_one_lightbox dsm_button_0\">Contact Us Today</a"
+      },
+      {
+       "target": ".et_pb_text_13 > .et_pb_text_inner > h2",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 1.84 (foreground color: #ffffff, background color: #f3b41b, font size: 30.0pt (40px), font weight: bold). Expected contrast ratio of 3:1",
+       "html": "<h2>10</h2>"
+      },
+      {
+       "target": ".et_pb_text_13 > .et_pb_text_inner > h5",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 1.84 (foreground color: #ffffff, background color: #f3b41b, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1",
+       "html": "<h5>New</h5>"
+      },
+      {
+       "target": ".et_pb_text_13 > .et_pb_text_inner > p > .expolorer_btn",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 1.84 (foreground color: #ffffff, background color: #f3b41b, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1",
+       "html": "<a class=\"expolorer_btn\">Explore</a>"
+      }
+     ]
+    },
+    {
+     "id": "heading-order",
+     "impact": "moderate",
+     "help": "Heading levels should only increase by one",
+     "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/heading-order?application=playwright",
+     "count": 8,
+     "nodes": [
+      {
+       "target": ".et_pb_blurb_0 > .et_pb_blurb_content > .et_pb_blurb_container > h4",
+       "summary": "Fix any of the following:\n  Heading order invalid",
+       "html": "<h4 class=\"et_pb_module_header\"><span>A Place To Call Your Own</span></h4>"
+      },
+      {
+       "target": ".et_pb_text_12 > .et_pb_text_inner > h5",
+       "summary": "Fix any of the following:\n  Heading order invalid",
+       "html": "<h5>Homes</h5>"
+      },
+      {
+       "target": ".et_pb_text_13 > .et_pb_text_inner > h5",
+       "summary": "Fix any of the following:\n  Heading order invalid",
+       "html": "<h5>New</h5>"
+      },
+      {
+       "target": ".et_pb_text_14 > .et_pb_text_inner > h5",
+       "summary": "Fix any of the following:\n  Heading order invalid",
+       "html": "<h5>Hot Offer</h5>"
+      },
+      {
+       "target": ".et_pb_text_15 > .et_pb_text_inner > h5",
+       "summary": "Fix any of the following:\n  Heading order invalid",
+       "html": "<h5>Featured Homes</h5>"
+      }
+     ]
+    },
+    {
+     "id": "label-title-only",
+     "impact": "serious",
+     "help": "Form elements should have a visible label",
+     "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/label-title-only?application=playwright",
+     "count": 1,
+     "nodes": [
+      {
+       "target": "input",
+       "summary": "Fix all of the following:\n  Only title used to generate label for form element",
+       "html": "<input type=\"search\" class=\"et-search-field\" placeholder=\"Search …\" value=\"\" name=\"s\" title=\"Search for:\">"
+      }
+     ]
+    },
+    {
+     "id": "landmark-one-main",
+     "impact": "moderate",
+     "help": "Document should have one main landmark",
+     "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/landmark-one-main?application=playwright",
+     "count": 1,
+     "nodes": [
+      {
+       "target": "html",
+       "summary": "Fix all of the following:\n  Document does not have a main landmark",
+       "html": "<html lang=\"en-US\" class=\"js\">"
+      }
+     ]
+    },
+    {
+     "id": "link-in-text-block",
+     "impact": "serious",
+     "help": "Links must be distinguishable without relying on color",
+     "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/link-in-text-block?application=playwright",
+     "count": 1,
+     "nodes": [
+      {
+       "target": "a[href=\"tel:5305281400\"]",
+       "summary": "Fix any of the following:\n  The link has insufficient color contrast of 2.08:1 with the surrounding text. (Minimum contrast is 3:1, link text: #2ea3f2, surrounding text: #666666)\n  The link has no styling (such as underline) to distinguish it from the surrounding text",
+       "html": "<a href=\"tel:5305281400\">Contact us today</a>"
+      }
+     ]
+    },
+    {
+     "id": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/link-name?application=playwright",
+     "count": 2,
+     "nodes": [
+      {
+       "target": ".et-pb-arrow-prev",
+       "summary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute",
+       "html": "<a class=\"et-pb-arrow-prev\" href=\"#\"><span>Previous</span></a>"
+      },
+      {
+       "target": ".et-pb-arrow-next",
+       "summary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute",
+       "html": "<a class=\"et-pb-arrow-next\" href=\"#\"><span>Next</span></a>"
+      }
+     ]
+    },
+    {
+     "id": "meta-viewport",
+     "impact": "critical",
+     "help": "Zooming and scaling must not be disabled",
+     "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/meta-viewport?application=playwright",
+     "count": 1,
+     "nodes": [
+      {
+       "target": "meta[name=\"viewport\"]",
+       "summary": "Fix any of the following:\n  user-scalable on <meta> tag disables zooming on mobile devices",
+       "html": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0\">"
+      }
+     ]
+    },
+    {
+     "id": "page-has-heading-one",
+     "impact": "moderate",
+     "help": "Page should contain a level-one heading",
+     "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/page-has-heading-one?application=playwright",
+     "count": 1,
+     "nodes": [
+      {
+       "target": "html",
+       "summary": "Fix all of the following:\n  Page must have a level-one heading",
+       "html": "<html lang=\"en-US\" class=\"js\">"
+      }
+     ]
+    },
+    {
+     "id": "region",
+     "impact": "moderate",
+     "help": "All page content should be contained by landmarks",
+     "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/region?application=playwright",
+     "count": 10,
+     "nodes": [
+      {
+       "target": ".et_pb_column_0",
+       "summary": "Fix any of the following:\n  Some page content is not contained by landmarks",
+       "html": "<div class=\"et_pb_column et_pb_column_1_4 et_pb_column_0  et_pb_css_mix_blend_mode_passthrough\"><div class=\"et_pb_module et_pb_text et_pb_text_0  et_pb_text_align_left et_pb_bg_layout_light\"><div clas"
+      },
+      {
+       "target": ".dsm-typing",
+       "summary": "Fix any of the following:\n  Some page content is not contained by landmarks",
+       "html": "<span class=\"dsm-typing\" data-dsm-typing-cursor=\"|\" data-dsm-typing-strings=\"Open M-F 8:00am to 4:00pm | Call 530-528-1400 | Find Your Dream Home \" data-dsm-typing-speed=\"100ms\" data-dsm-typing-backsp"
+      },
+      {
+       "target": ".et_pb_slide_0",
+       "summary": "Fix any of the following:\n  Some page content is not contained by landmarks",
+       "html": "<div class=\"et_pb_slide et_pb_slide_0 et_clickable et_pb_bg_layout_dark et_pb_media_alignment_center et_pb_slider_with_overlay et-pb-active-slide\" data-slide-id=\"et_pb_slide_0\">"
+      },
+      {
+       "target": ".et-pb-controllers",
+       "summary": "Fix any of the following:\n  Some page content is not contained by landmarks",
+       "html": "<div class=\"et-pb-controllers\"><a href=\"#\" class=\"et-pb-active-control\">1</a><a href=\"#\">2</a></div>"
+      },
+      {
+       "target": ".et_pb_section_3",
+       "summary": "Fix any of the following:\n  Some page content is not contained by landmarks",
+       "html": "<div class=\"et_pb_section et_pb_section_3 et_pb_with_background et_section_regular\">"
+      }
+     ]
+    },
+    {
+     "id": "target-size",
+     "impact": "serious",
+     "help": "All touch targets must be 24px large, or leave sufficient space",
+     "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/target-size?application=playwright",
+     "count": 2,
+     "nodes": [
+      {
+       "target": ".et-pb-active-control",
+       "summary": "Fix any of the following:\n  Target has insufficient size (7px by 7px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 10px instead of at least 24px.",
+       "html": "<a href=\"#\" class=\"et-pb-active-control\">1</a>"
+      },
+      {
+       "target": ".et-pb-controllers > a[href=\"#\"]:nth-child(2)",
+       "summary": "Fix any of the following:\n  Target has insufficient size (7px by 7px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 10px instead of at least 24px.",
+       "html": "<a href=\"#\">2</a>"
+      }
+     ]
+    }
+   ],
+   "needsReview": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 20,
+     "reasons": [
+      "bgImage",
+      "shortTextContent"
+     ]
+    }
+   ]
+  },
+  {
+   "site": "Shasta Builds",
+   "url": "https://shastabuilds.com/",
+   "view": "phone",
+   "status": "ok",
+   "http": 200,
+   "title": "Home - Shasta Builders Exchange",
+   "axe": "4.10.3",
+   "passes": 26,
+   "violations": [
+    {
+     "id": "landmark-one-main",
+     "impact": "moderate",
+     "help": "Document should have one main landmark",
+     "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/landmark-one-main?application=playwright",
+     "count": 1,
+     "nodes": [
+      {
+       "target": "html",
+       "summary": "Fix all of the following:\n  Document does not have a main landmark",
+       "html": "<html lang=\"en-US\" prefix=\"og: https://ogp.me/ns#\" class=\"js\">"
+      }
+     ]
+    },
+    {
+     "id": "region",
+     "impact": "moderate",
+     "help": "All page content should be contained by landmarks",
+     "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/region?application=playwright",
+     "count": 1,
+     "nodes": [
+      {
+       "target": "#main-content",
+       "summary": "Fix any of the following:\n  Some page content is not contained by landmarks",
+       "html": "<div id=\"main-content\">"
+      }
+     ]
+    }
+   ],
+   "needsReview": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 7,
+     "reasons": [
+      "bgGradient"
+     ]
+    }
+   ]
+  },
+  {
+   "site": "Shasta Builds",
+   "url": "https://shastabuilds.com/",
+   "view": "desktop",
+   "status": "ok",
+   "http": 200,
+   "title": "Home - Shasta Builders Exchange",
+   "axe": "4.10.3",
+   "passes": 26,
+   "violations": [
+    {
+     "id": "landmark-one-main",
+     "impact": "moderate",
+     "help": "Document should have one main landmark",
+     "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/landmark-one-main?application=playwright",
+     "count": 1,
+     "nodes": [
+      {
+       "target": "html",
+       "summary": "Fix all of the following:\n  Document does not have a main landmark",
+       "html": "<html lang=\"en-US\" prefix=\"og: https://ogp.me/ns#\" class=\"js\">"
+      }
+     ]
+    },
+    {
+     "id": "region",
+     "impact": "moderate",
+     "help": "All page content should be contained by landmarks",
+     "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/region?application=playwright",
+     "count": 1,
+     "nodes": [
+      {
+       "target": "#main-content",
+       "summary": "Fix any of the following:\n  Some page content is not contained by landmarks",
+       "html": "<div id=\"main-content\">"
+      }
+     ]
+    }
+   ],
+   "needsReview": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 7,
+     "reasons": [
+      "bgGradient"
+     ]
+    }
+   ]
+  },
+  {
+   "site": "Taste of Redding",
+   "url": "https://tasteofredding.org/",
+   "view": "phone",
+   "status": "ok",
+   "http": 200,
+   "title": "Taste of Redding 2027 - Sunday, June 13 - Redding West Rotary",
+   "axe": "4.10.3",
+   "passes": 40,
+   "violations": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/color-contrast?application=playwright",
+     "count": 10,
+     "nodes": [
+      {
+       "target": ".vc_col-sm-3.wpb_column.vc_column_container:nth-child(1) > .vc_column-inner > .wpb_wrapper > .wpb_text_column > .wpb_wrapper > p > a > strong",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.17 (foreground color: #1b98e0, background color: #ffffff, font size: 12.0pt (16px), font weight: bold). Expected contrast ratio of 4.5:1",
+       "html": "<strong>RESTAURANTS</strong>"
+      },
+      {
+       "target": ".vc_col-sm-3.wpb_column.vc_column_container:nth-child(2) > .vc_column-inner > .wpb_wrapper > .wpb_text_column > .wpb_wrapper > p > a > strong",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.17 (foreground color: #1b98e0, background color: #ffffff, font size: 12.0pt (16px), font weight: bold). Expected contrast ratio of 4.5:1",
+       "html": "<strong>SPIRITS</strong>"
+      },
+      {
+       "target": ".vc_col-sm-3.wpb_column.vc_column_container:nth-child(3) > .vc_column-inner > .wpb_wrapper > .wpb_text_column > .wpb_wrapper > p > a > strong",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.17 (foreground color: #1b98e0, background color: #ffffff, font size: 12.0pt (16px), font weight: bold). Expected contrast ratio of 4.5:1",
+       "html": "<strong>ENTERTAINMENT</strong>"
+      },
+      {
+       "target": ".vc_col-sm-3.wpb_column.vc_column_container:nth-child(4) > .vc_column-inner > .wpb_wrapper > .wpb_text_column > .wpb_wrapper > p > a > strong",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.17 (foreground color: #1b98e0, background color: #ffffff, font size: 12.0pt (16px), font weight: bold). Expected contrast ratio of 4.5:1",
+       "html": "<strong>SPONSORS</strong>"
+      },
+      {
+       "target": ".us_custom_cda6f729 > a",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.59 (foreground color: #1b98e0, background color: #e8e8e8, font size: 22.5pt (30px), font weight: normal). Expected contrast ratio of 3:1",
+       "html": "<a href=\"https://tasteofredding.org/tickets/\">So what is <strong>Taste Of Redding</strong>?</a>"
+      }
+     ]
+    },
+    {
+     "id": "link-in-text-block",
+     "impact": "serious",
+     "help": "Links must be distinguishable without relying on color",
+     "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/link-in-text-block?application=playwright",
+     "count": 3,
+     "nodes": [
+      {
+       "target": "a[href$=\"dignityhealth.org/\"]",
+       "summary": "Fix any of the following:\n  The link has insufficient color contrast of 2.01:1 with the surrounding text. (Minimum contrast is 3:1, link text: #666666, surrounding text: #999999)\n  The link has no styling (such as underline) to distinguish it from the surrounding text",
+       "html": "<a href=\"https://www.dignityhealth.org/\">Dignity Health</a>"
+      },
+      {
+       "target": "p > a:nth-child(2)",
+       "summary": "Fix any of the following:\n  The link has insufficient color contrast of 2.01:1 with the surrounding text. (Minimum contrast is 3:1, link text: #666666, surrounding text: #999999)\n  The link has no styling (such as underline) to distinguish it from the surrounding text",
+       "html": "<a href=\"https://www.reddingwestrotary.org/\">Redding West Rotary</a>"
+      },
+      {
+       "target": ".privacy-policy-link",
+       "summary": "Fix any of the following:\n  The link has insufficient color contrast of 1.8:1 with the surrounding text. (Minimum contrast is 3:1, link text: #1b98e0, surrounding text: #666666)\n  The link has no styling (such as underline) to distinguish it from the surrounding text",
+       "html": "<a target=\"_blank\" class=\"privacy-policy-link\" href=\"https://tasteofredding.org/privacy-policy/\" rel=\"privacy-policy\">Privacy Policy</a>"
+      }
+     ]
+    },
+    {
+     "id": "region",
+     "impact": "moderate",
+     "help": "All page content should be contained by landmarks",
+     "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/region?application=playwright",
+     "count": 1,
+     "nodes": [
+      {
+       "target": ".l-cookie-message",
+       "summary": "Fix any of the following:\n  Some page content is not contained by landmarks",
+       "html": "<div class=\"l-cookie-message\">This site uses only a few essential cookies. Ticket sales are handled by Eventbrite, which sets its own cookies. <a target=\"_blank\" class=\"privacy-policy-link\" href=\"http"
+      }
+     ]
+    }
+   ],
+   "needsReview": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 10,
+     "reasons": [
+      "bgImage"
+     ]
+    }
+   ]
+  },
+  {
+   "site": "Taste of Redding",
+   "url": "https://tasteofredding.org/",
+   "view": "desktop",
+   "status": "ok",
+   "http": 200,
+   "title": "Taste of Redding 2027 - Sunday, June 13 - Redding West Rotary",
+   "axe": "4.10.3",
+   "passes": 42,
+   "violations": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/color-contrast?application=playwright",
+     "count": 12,
+     "nodes": [
+      {
+       "target": ".ush_btn_2 > .w-btn-label",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.17 (foreground color: #ffffff, background color: #1b98e0, font size: 12.8pt (17px), font weight: bold). Expected contrast ratio of 4.5:1",
+       "html": "<span class=\"w-btn-label\">BUY TICKETS</span>"
+      },
+      {
+       "target": "a[aria-current=\"page\"] > .w-nav-title",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.17 (foreground color: #1b98e0, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1",
+       "html": "<span class=\"w-nav-title\">Home</span>"
+      },
+      {
+       "target": ".vc_col-sm-3.wpb_column.vc_column_container:nth-child(1) > .vc_column-inner > .wpb_wrapper > .wpb_text_column > .wpb_wrapper > p > a > strong",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.17 (foreground color: #1b98e0, background color: #ffffff, font size: 12.8pt (17px), font weight: bold). Expected contrast ratio of 4.5:1",
+       "html": "<strong>RESTAURANTS</strong>"
+      },
+      {
+       "target": ".vc_col-sm-3.wpb_column.vc_column_container:nth-child(2) > .vc_column-inner > .wpb_wrapper > .wpb_text_column > .wpb_wrapper > p > a > strong",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.17 (foreground color: #1b98e0, background color: #ffffff, font size: 12.8pt (17px), font weight: bold). Expected contrast ratio of 4.5:1",
+       "html": "<strong>SPIRITS</strong>"
+      },
+      {
+       "target": ".vc_col-sm-3.wpb_column.vc_column_container:nth-child(3) > .vc_column-inner > .wpb_wrapper > .wpb_text_column > .wpb_wrapper > p > a > strong",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.17 (foreground color: #1b98e0, background color: #ffffff, font size: 12.8pt (17px), font weight: bold). Expected contrast ratio of 4.5:1",
+       "html": "<strong>ENTERTAINMENT</strong>"
+      }
+     ]
+    },
+    {
+     "id": "link-in-text-block",
+     "impact": "serious",
+     "help": "Links must be distinguishable without relying on color",
+     "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/link-in-text-block?application=playwright",
+     "count": 3,
+     "nodes": [
+      {
+       "target": "a[href$=\"dignityhealth.org/\"]",
+       "summary": "Fix any of the following:\n  The link has insufficient color contrast of 2.01:1 with the surrounding text. (Minimum contrast is 3:1, link text: #666666, surrounding text: #999999)\n  The link has no styling (such as underline) to distinguish it from the surrounding text",
+       "html": "<a href=\"https://www.dignityhealth.org/\">Dignity Health</a>"
+      },
+      {
+       "target": "p > a:nth-child(2)",
+       "summary": "Fix any of the following:\n  The link has insufficient color contrast of 2.01:1 with the surrounding text. (Minimum contrast is 3:1, link text: #666666, surrounding text: #999999)\n  The link has no styling (such as underline) to distinguish it from the surrounding text",
+       "html": "<a href=\"https://www.reddingwestrotary.org/\">Redding West Rotary</a>"
+      },
+      {
+       "target": ".privacy-policy-link",
+       "summary": "Fix any of the following:\n  The link has insufficient color contrast of 1.8:1 with the surrounding text. (Minimum contrast is 3:1, link text: #1b98e0, surrounding text: #666666)\n  The link has no styling (such as underline) to distinguish it from the surrounding text",
+       "html": "<a target=\"_blank\" class=\"privacy-policy-link\" href=\"https://tasteofredding.org/privacy-policy/\" rel=\"privacy-policy\">Privacy Policy</a>"
+      }
+     ]
+    },
+    {
+     "id": "region",
+     "impact": "moderate",
+     "help": "All page content should be contained by landmarks",
+     "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/region?application=playwright",
+     "count": 1,
+     "nodes": [
+      {
+       "target": ".l-cookie-message",
+       "summary": "Fix any of the following:\n  Some page content is not contained by landmarks",
+       "html": "<div class=\"l-cookie-message\">This site uses only a few essential cookies. Ticket sales are handled by Eventbrite, which sets its own cookies. <a target=\"_blank\" class=\"privacy-policy-link\" href=\"http"
+      }
+     ]
+    }
+   ],
+   "needsReview": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 10,
+     "reasons": [
+      "bgImage"
      ]
     }
    ]
