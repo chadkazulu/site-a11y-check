@@ -1,5 +1,5 @@
 {
- "date": "2026-12-10",
+ "date": "2026-12-17",
  "results": [
   {
    "site": "Empire Drywall",
@@ -309,7 +309,7 @@
      "impact": "serious",
      "help": "Elements must meet minimum color contrast ratio thresholds",
      "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/color-contrast?application=playwright",
-     "count": 12,
+     "count": 11,
      "nodes": [
       {
        "target": ".et_first_mobile_item > a[aria-current=\"page\"][href$=\"mobilehomes4less.com/\"]",
@@ -529,7 +529,7 @@
      "impact": "serious",
      "help": "Elements must meet minimum color contrast ratio thresholds",
      "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/color-contrast?application=playwright",
-     "count": 11,
+     "count": 10,
      "nodes": [
       {
        "target": "a[href=\"tel:5305281400\"]",

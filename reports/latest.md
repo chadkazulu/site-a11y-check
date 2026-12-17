@@ -1,4 +1,4 @@
-# Accessibility scan (axe-core), 2026-12-10
+# Accessibility scan (axe-core), 2026-12-17
 
 Read-only scan of each home page as a logged-out visitor, phone (Pixel 7) and desktop (1366 px), WCAG 2.0-2.2 A/AA plus axe best practices.
 
@@ -30,7 +30,7 @@ Read-only scan of each home page as a logged-out visitor, phone (Pixel 7) and de
 
 ## MobileHomes4Less (phone)
 
-- **Elements must meet minimum color contrast ratio thresholds** (color-contrast, serious, 12 elements) https://dequeuniversity.com/rules/axe/4.10/color-contrast?application=playwright
+- **Elements must meet minimum color contrast ratio thresholds** (color-contrast, serious, 11 elements) https://dequeuniversity.com/rules/axe/4.10/color-contrast?application=playwright
   - `.et_first_mobile_item > a[aria-current="page"][href$="mobilehomes4less.com/"]`: Fix any of the following:   Element has insufficient color contrast of 3.73 (foreground color: #ffffff, background color: #d76037, font size: 10.5pt (14px), font weight: bold). Expected contrast ratio of 4.5:1
   - `a[href="tel:5305281400"]`: Fix any of the following:   Element has insufficient color contrast of 2.47 (foreground color: #2ea3f2, background color: #f3f3f3, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1
   - `.et_pb_button_one`: Fix any of the following:   Element has insufficient color contrast of 1.84 (foreground color: #ffffff, background color: #f3b41b, font size: 15.0pt (20px), font weight: normal). Expected contrast ratio of 4.5:1
@@ -73,7 +73,7 @@ Read-only scan of each home page as a logged-out visitor, phone (Pixel 7) and de
 
 ## MobileHomes4Less (desktop)
 
-- **Elements must meet minimum color contrast ratio thresholds** (color-contrast, serious, 11 elements) https://dequeuniversity.com/rules/axe/4.10/color-contrast?application=playwright
+- **Elements must meet minimum color contrast ratio thresholds** (color-contrast, serious, 10 elements) https://dequeuniversity.com/rules/axe/4.10/color-contrast?application=playwright
   - `a[href="tel:5305281400"]`: Fix any of the following:   Element has insufficient color contrast of 2.47 (foreground color: #2ea3f2, background color: #f3f3f3, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1
   - `.et_pb_button_one`: Fix any of the following:   Element has insufficient color contrast of 1.84 (foreground color: #ffffff, background color: #f3b41b, font size: 15.0pt (20px), font weight: normal). Expected contrast ratio of 4.5:1
   - `.et_pb_text_13 > .et_pb_text_inner > h2`: Fix any of the following:   Element has insufficient color contrast of 1.84 (foreground color: #ffffff, background color: #f3b41b, font size: 30.0pt (40px), font weight: bold). Expected contrast ratio of 3:1
