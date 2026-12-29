@@ -47,6 +47,132 @@
    ]
   },
   {
+   "url": "https://tasteofredding.org/sponsors/",
+   "path": "/sponsors/",
+   "view": "phone",
+   "status": "ok",
+   "http": 200,
+   "title": "Sponsors - Taste of Redding",
+   "axe": "4.10.3",
+   "passes": 42,
+   "violations": [],
+   "needsReview": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 2,
+     "reasons": [
+      "bgGradient"
+     ]
+    }
+   ]
+  },
+  {
+   "url": "https://tasteofredding.org/sponsors/",
+   "path": "/sponsors/",
+   "view": "desktop",
+   "status": "ok",
+   "http": 200,
+   "title": "Sponsors - Taste of Redding",
+   "axe": "4.10.3",
+   "passes": 42,
+   "violations": [],
+   "needsReview": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 2,
+     "reasons": [
+      "bgGradient"
+     ]
+    }
+   ]
+  },
+  {
+   "url": "https://tasteofredding.org/beerwine/",
+   "path": "/beerwine/",
+   "view": "phone",
+   "status": "ok",
+   "http": 200,
+   "title": "Beer and Wine - Taste of Redding",
+   "axe": "4.10.3",
+   "passes": 42,
+   "violations": [],
+   "needsReview": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 2,
+     "reasons": [
+      "bgGradient"
+     ]
+    }
+   ]
+  },
+  {
+   "url": "https://tasteofredding.org/beerwine/",
+   "path": "/beerwine/",
+   "view": "desktop",
+   "status": "ok",
+   "http": 200,
+   "title": "Beer and Wine - Taste of Redding",
+   "axe": "4.10.3",
+   "passes": 42,
+   "violations": [],
+   "needsReview": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 2,
+     "reasons": [
+      "bgGradient"
+     ]
+    }
+   ]
+  },
+  {
+   "url": "https://tasteofredding.org/restaurants/",
+   "path": "/restaurants/",
+   "view": "phone",
+   "status": "ok",
+   "http": 200,
+   "title": "Restaurants - Taste of Redding",
+   "axe": "4.10.3",
+   "passes": 42,
+   "violations": [],
+   "needsReview": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 2,
+     "reasons": [
+      "bgGradient"
+     ]
+    }
+   ]
+  },
+  {
+   "url": "https://tasteofredding.org/restaurants/",
+   "path": "/restaurants/",
+   "view": "desktop",
+   "status": "ok",
+   "http": 200,
+   "title": "Restaurants - Taste of Redding",
+   "axe": "4.10.3",
+   "passes": 42,
+   "violations": [],
+   "needsReview": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 2,
+     "reasons": [
+      "bgGradient"
+     ]
+    }
+   ]
+  },
+  {
    "url": "https://tasteofredding.org/tickets/",
    "path": "/tickets/",
    "view": "phone",
@@ -217,139 +343,12 @@
    ]
   },
   {
-   "url": "https://tasteofredding.org/beerwine/",
-   "path": "/beerwine/",
-   "view": "phone",
-   "status": "ok",
-   "http": 200,
-   "title": "Beer and Wine - Taste of Redding",
-   "axe": "4.10.3",
-   "passes": 40,
-   "violations": [],
-   "needsReview": [
-    {
-     "id": "color-contrast",
-     "impact": "serious",
-     "count": 2,
-     "reasons": [
-      "bgGradient"
-     ]
-    }
-   ]
-  },
-  {
-   "url": "https://tasteofredding.org/beerwine/",
-   "path": "/beerwine/",
-   "view": "desktop",
-   "status": "ok",
-   "http": 200,
-   "title": "Beer and Wine - Taste of Redding",
-   "axe": "4.10.3",
-   "passes": 41,
-   "violations": [],
-   "needsReview": [
-    {
-     "id": "color-contrast",
-     "impact": "serious",
-     "count": 2,
-     "reasons": [
-      "bgGradient"
-     ]
-    }
-   ]
-  },
-  {
-   "url": "https://tasteofredding.org/restaurants/",
-   "path": "/restaurants/",
-   "view": "phone",
-   "status": "ok",
-   "http": 200,
-   "title": "Restaurants - Taste of Redding",
-   "axe": "4.10.3",
-   "passes": 40,
-   "violations": [],
-   "needsReview": [
-    {
-     "id": "color-contrast",
-     "impact": "serious",
-     "count": 2,
-     "reasons": [
-      "bgGradient"
-     ]
-    }
-   ]
-  },
-  {
-   "url": "https://tasteofredding.org/restaurants/",
-   "path": "/restaurants/",
-   "view": "desktop",
-   "status": "ok",
-   "http": 200,
-   "title": "Restaurants - Taste of Redding",
-   "axe": "4.10.3",
-   "passes": 41,
-   "violations": [],
-   "needsReview": [
-    {
-     "id": "color-contrast",
-     "impact": "serious",
-     "count": 2,
-     "reasons": [
-      "bgGradient"
-     ]
-    }
-   ]
-  },
-  {
-   "url": "https://tasteofredding.org/sponsors/",
-   "path": "/sponsors/",
-   "view": "phone",
-   "status": "ok",
-   "http": 200,
-   "title": "Sponsors - Taste of Redding",
-   "axe": "4.10.3",
-   "passes": 40,
-   "violations": [],
-   "needsReview": [
-    {
-     "id": "color-contrast",
-     "impact": "serious",
-     "count": 3,
-     "reasons": [
-      "bgGradient",
-      "elmPartiallyObscuring"
-     ]
-    }
-   ]
-  },
-  {
-   "url": "https://tasteofredding.org/sponsors/",
-   "path": "/sponsors/",
-   "view": "desktop",
-   "status": "ok",
-   "http": 200,
-   "title": "Sponsors - Taste of Redding",
-   "axe": "4.10.3",
-   "passes": 41,
-   "violations": [],
-   "needsReview": [
-    {
-     "id": "color-contrast",
-     "impact": "serious",
-     "count": 2,
-     "reasons": [
-      "bgGradient"
-     ]
-    }
-   ]
-  },
-  {
    "url": "https://tasteofredding.org/privacy-policy/",
    "path": "/privacy-policy/",
    "view": "phone",
    "status": "ok",
    "http": 200,
-   "title": "Privacy Policy - 2027 Taste Of Redding - Sunday, June 13, 2027",
+   "title": "Privacy Policy - Taste of Redding",
    "axe": "4.10.3",
    "passes": 42,
    "violations": [],
@@ -361,7 +360,7 @@
    "view": "desktop",
    "status": "ok",
    "http": 200,
-   "title": "Privacy Policy - 2027 Taste Of Redding - Sunday, June 13, 2027",
+   "title": "Privacy Policy - Taste of Redding",
    "axe": "4.10.3",
    "passes": 41,
    "violations": [],
@@ -373,7 +372,7 @@
    "view": "phone",
    "status": "ok",
    "http": 200,
-   "title": "Accessibility Statement - 2027 Taste Of Redding - Sunday, June 13, 2027",
+   "title": "Accessibility Statement - Taste of Redding",
    "axe": "4.10.3",
    "passes": 42,
    "violations": [],
@@ -385,7 +384,7 @@
    "view": "desktop",
    "status": "ok",
    "http": 200,
-   "title": "Accessibility Statement - 2027 Taste Of Redding - Sunday, June 13, 2027",
+   "title": "Accessibility Statement - Taste of Redding",
    "axe": "4.10.3",
    "passes": 41,
    "violations": [],
@@ -397,7 +396,7 @@
    "view": "phone",
    "status": "ok",
    "http": 200,
-   "title": "Cookie Policy - 2027 Taste Of Redding - Sunday, June 13, 2027",
+   "title": "Cookie Policy - Taste of Redding",
    "axe": "4.10.3",
    "passes": 42,
    "violations": [],
@@ -418,7 +417,7 @@
    "view": "desktop",
    "status": "ok",
    "http": 200,
-   "title": "Cookie Policy - 2027 Taste Of Redding - Sunday, June 13, 2027",
+   "title": "Cookie Policy - Taste of Redding",
    "axe": "4.10.3",
    "passes": 41,
    "violations": [],
