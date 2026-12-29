@@ -17,8 +17,6 @@ const SITES = {
   'mobilehomes4less': ['MobileHomes4Less', 'https://mobilehomes4less.com/'],
   'shasta-builds': ['Shasta Builds', 'https://shastabuilds.com/'],
   'taste-of-redding': ['Taste of Redding', 'https://tasteofredding.org/'],
-  // Temporary (6 Dec 2026): the Taste of Redding Divi rebuild before launch. Only works while its coming-soon screen is paused. Remove after launch.
-  'taste-of-redding-staging': ['Taste of Redding (staging)', 'https://staging.tasteofredding.org/'],
 };
 const arg = process.argv[2] || 'trade-school';
 const [NAME, BASE] = SITES[arg] || ['Test site', arg];

@@ -3,7 +3,7 @@
 A weekly, read-only accessibility scan of nine home pages managed for Shasta Builders Exchange:
 empiredrywallandframing.com, thetradeschool.org, whitebearconstruction.com, sbecfund.org, empirepaintingcompany.com, numafinancialservices.com, mobilehomes4less.com, shastabuilds.com and tasteofredding.org (the last four added 6 Dec 2026).
 
-A full-site scan (every page in a site's sitemap) runs on demand: **Actions** > *Full-site accessibility scan (axe-core)* > **Run workflow** > pick a site. `taste-of-redding-staging` is temporary, for the rebuild before launch.
+A full-site scan (every page in a site's sitemap) runs on demand: **Actions** > *Full-site accessibility scan (axe-core)* > **Run workflow** > pick a site.
 
 - **When:** Wednesdays at about 12:17 pm Pacific (1:17 pm in summer), before Claude's weekly SEO + accessibility check. To scan now: **Actions** tab > *Weekly accessibility scan (axe-core)* > **Run workflow**.
 - **What:** each home page as a logged-out visitor, at phone (Pixel 7) and desktop (1366 px) size, with [axe-core](https://github.com/dequelabs/axe-core) rules for WCAG 2.0, 2.1 and 2.2 levels A and AA, plus axe best practices. The scan only reads the pages; it never logs in or changes anything.
