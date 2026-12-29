@@ -347,27 +347,7 @@
    "title": "Taste of Redding Tickets 2027 - June 13, Redding CA",
    "axe": "4.10.3",
    "passes": 54,
-   "violations": [
-    {
-     "id": "landmark-unique",
-     "impact": "moderate",
-     "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
-     "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/landmark-unique?application=playwright",
-     "count": 2,
-     "nodes": [
-      {
-       "target": "header",
-       "summary": "Fix any of the following:\n  The landmark must have a unique aria-label, aria-labelledby, or title to make landmarks distinguishable",
-       "html": "<header class=\"et-l et-l--header\">"
-      },
-      {
-       "target": "#main-content",
-       "summary": "Fix any of the following:\n  The landmark must have a unique aria-label, aria-labelledby, or title to make landmarks distinguishable",
-       "html": "<div id=\"main-content\" role=\"main\" tabindex=\"-1\">"
-      }
-     ]
-    }
-   ],
+   "violations": [],
    "needsReview": [
     {
      "id": "color-contrast",
@@ -388,27 +368,7 @@
    "title": "Taste of Redding Tickets 2027 - June 13, Redding CA",
    "axe": "4.10.3",
    "passes": 52,
-   "violations": [
-    {
-     "id": "landmark-unique",
-     "impact": "moderate",
-     "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
-     "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/landmark-unique?application=playwright",
-     "count": 2,
-     "nodes": [
-      {
-       "target": "header",
-       "summary": "Fix any of the following:\n  The landmark must have a unique aria-label, aria-labelledby, or title to make landmarks distinguishable",
-       "html": "<header class=\"et-l et-l--header\">"
-      },
-      {
-       "target": "#main-content",
-       "summary": "Fix any of the following:\n  The landmark must have a unique aria-label, aria-labelledby, or title to make landmarks distinguishable",
-       "html": "<div id=\"main-content\" role=\"main\" tabindex=\"-1\">"
-      }
-     ]
-    }
-   ],
+   "violations": [],
    "needsReview": [
     {
      "id": "color-contrast",
