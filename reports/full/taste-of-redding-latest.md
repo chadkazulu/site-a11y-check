@@ -6,15 +6,15 @@
 
 | Page | Phone | Desktop | Needs review (phone / desktop) |
 |---|---|---|---|
-| / | Clean | Clean | 8 / 7 |
-| /beerwine/ | Clean | Clean | 3 / 3 |
-| /restaurants/ | Clean | Clean | 3 / 3 |
-| /entertainment/ | Clean | Clean | 3 / 3 |
-| /sponsors/ | Clean | Clean | 2 / 2 |
-| /privacy-policy/ | Clean | Clean | 1 / 0 |
-| /accessibility-statement/ | Clean | Clean | 1 / 1 |
-| /cookie-policy/ | Clean | Clean | 1 / 1 |
-| /tickets/ | Clean | Clean | 2 / 5 |
+| / | Clean | Clean | 7 / 7 |
+| /faq/ | Clean | Clean | 1 / 1 |
 | /venue/ | Clean | Clean | 3 / 2 |
-| /faq/ | Clean | Clean | 2 / 2 |
-| /contact-us/ | Clean | Clean | 2 / 1 |
+| /entertainment/ | Clean | Clean | 2 / 2 |
+| /beerwine/ | Clean | Clean | 2 / 2 |
+| /restaurants/ | Clean | Clean | 2 / 2 |
+| /sponsors/ | Clean | Clean | 3 / 2 |
+| /privacy-policy/ | Clean | Clean | 0 / 0 |
+| /accessibility-statement/ | Clean | Clean | 0 / 0 |
+| /cookie-policy/ | Clean | Clean | 1 / 0 |
+| /tickets/ | Clean | Clean | 2 / 5 |
+| /contact-us/ | Clean | Clean | 1 / 1 |
