@@ -7,14 +7,14 @@
 | Page | Phone | Desktop | Needs review (phone / desktop) |
 |---|---|---|---|
 | / | Clean | Clean | 7 / 7 |
+| /tickets/ | Clean | Clean | 2 / 5 |
+| /entertainment/ | Clean | Clean | 2 / 2 |
 | /faq/ | Clean | Clean | 1 / 1 |
 | /venue/ | Clean | Clean | 3 / 2 |
-| /entertainment/ | Clean | Clean | 2 / 2 |
 | /beerwine/ | Clean | Clean | 2 / 2 |
 | /restaurants/ | Clean | Clean | 2 / 2 |
 | /sponsors/ | Clean | Clean | 3 / 2 |
 | /privacy-policy/ | Clean | Clean | 0 / 0 |
 | /accessibility-statement/ | Clean | Clean | 0 / 0 |
 | /cookie-policy/ | Clean | Clean | 1 / 0 |
-| /tickets/ | Clean | Clean | 2 / 5 |
 | /contact-us/ | Clean | Clean | 1 / 1 |
