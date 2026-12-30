@@ -1,5 +1,5 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "site": "Taste of Redding",
  "base": "https://tasteofredding.org/",
  "source": "sitemap_index.xml",
@@ -12,7 +12,7 @@
    "http": 200,
    "title": "Taste of Redding 2027 - Sunday, June 13 - Redding West Rotary",
    "axe": "4.10.3",
-   "passes": 40,
+   "passes": 41,
    "violations": [],
    "needsReview": [
     {
@@ -33,7 +33,7 @@
    "http": 200,
    "title": "Taste of Redding 2027 - Sunday, June 13 - Redding West Rotary",
    "axe": "4.10.3",
-   "passes": 41,
+   "passes": 42,
    "violations": [],
    "needsReview": [
     {

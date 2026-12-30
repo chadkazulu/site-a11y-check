@@ -1,4 +1,4 @@
-# Full-site accessibility scan (axe-core): Taste of Redding, 2026-12-29
+# Full-site accessibility scan (axe-core): Taste of Redding, 2026-12-30
 
 12 pages from sitemap_index.xml, each at phone (Pixel 7) and desktop (1366 px), logged out. WCAG 2.0-2.2 A/AA plus axe best practices. Read-only.
 
