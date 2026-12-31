@@ -1,0 +1,469 @@
+{
+ "date": "2026-12-31",
+ "results": [
+  {
+   "site": "Empire Drywall",
+   "url": "https://empiredrywallandframing.com/",
+   "view": "phone",
+   "status": "ok",
+   "http": 200,
+   "title": "Drywall & Steel Stud Framing Contractor in Redding, CA | Empire Drywall",
+   "axe": "4.10.3",
+   "passes": 48,
+   "violations": [],
+   "needsReview": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 10,
+     "reasons": [
+      "bgOverlap",
+      "bgGradient",
+      "elmPartiallyObscuring",
+      "elmPartiallyObscured"
+     ]
+    }
+   ]
+  },
+  {
+   "site": "Empire Drywall",
+   "url": "https://empiredrywallandframing.com/",
+   "view": "desktop",
+   "status": "ok",
+   "http": 200,
+   "title": "Drywall & Steel Stud Framing Contractor in Redding, CA | Empire Drywall",
+   "axe": "4.10.3",
+   "passes": 47,
+   "violations": [],
+   "needsReview": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 16,
+     "reasons": [
+      "bgOverlap",
+      "bgGradient",
+      "elmPartiallyObscured",
+      "elmPartiallyObscuring"
+     ]
+    }
+   ]
+  },
+  {
+   "site": "The Trade School",
+   "url": "https://thetradeschool.org/",
+   "view": "phone",
+   "status": "ok",
+   "http": 200,
+   "title": "Construction Trade School in Redding, CA - The Trade School",
+   "axe": "4.10.3",
+   "passes": 43,
+   "violations": [],
+   "needsReview": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 15,
+     "reasons": [
+      "bgImage",
+      "elmPartiallyObscuring"
+     ]
+    }
+   ]
+  },
+  {
+   "site": "The Trade School",
+   "url": "https://thetradeschool.org/",
+   "view": "desktop",
+   "status": "ok",
+   "http": 200,
+   "title": "Construction Trade School in Redding, CA - The Trade School",
+   "axe": "4.10.3",
+   "passes": 44,
+   "violations": [],
+   "needsReview": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 15,
+     "reasons": [
+      "bgImage",
+      "elmPartiallyObscuring"
+     ]
+    }
+   ]
+  },
+  {
+   "site": "White Bear Construction",
+   "url": "https://whitebearconstruction.com/",
+   "view": "phone",
+   "status": "ok",
+   "http": 200,
+   "title": "White Bear Construction, Inc. | General Engineering Contractor in Alturas, CA",
+   "axe": "4.10.3",
+   "passes": 49,
+   "violations": [],
+   "needsReview": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 12,
+     "reasons": [
+      "bgImage",
+      "elmPartiallyObscured",
+      "elmPartiallyObscuring"
+     ]
+    }
+   ]
+  },
+  {
+   "site": "White Bear Construction",
+   "url": "https://whitebearconstruction.com/",
+   "view": "desktop",
+   "status": "ok",
+   "http": 200,
+   "title": "White Bear Construction, Inc. | General Engineering Contractor in Alturas, CA",
+   "axe": "4.10.3",
+   "passes": 48,
+   "violations": [],
+   "needsReview": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 18,
+     "reasons": [
+      "bgOverlap",
+      "bgImage",
+      "elmPartiallyObscured"
+     ]
+    }
+   ]
+  },
+  {
+   "site": "SBE Community Fund",
+   "url": "https://sbecfund.org/",
+   "view": "phone",
+   "status": "ok",
+   "http": 200,
+   "title": "SBE Community Fund | Building Our Community",
+   "axe": "4.10.3",
+   "passes": 44,
+   "violations": [],
+   "needsReview": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 3,
+     "reasons": [
+      "bgImage",
+      "elmPartiallyObscured",
+      "elmPartiallyObscuring"
+     ]
+    }
+   ]
+  },
+  {
+   "site": "SBE Community Fund",
+   "url": "https://sbecfund.org/",
+   "view": "desktop",
+   "status": "ok",
+   "http": 200,
+   "title": "SBE Community Fund | Building Our Community",
+   "axe": "4.10.3",
+   "passes": 45,
+   "violations": [],
+   "needsReview": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 10,
+     "reasons": [
+      "bgOverlap",
+      "bgGradient",
+      "elmPartiallyObscuring",
+      "elmPartiallyObscured"
+     ]
+    }
+   ]
+  },
+  {
+   "site": "Empire Painting",
+   "url": "https://empirepaintingcompany.com/",
+   "view": "phone",
+   "status": "ok",
+   "http": 200,
+   "title": "House Painters in Redding, CA | Empire Painting Company",
+   "axe": "4.10.3",
+   "passes": 50,
+   "violations": [],
+   "needsReview": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 4,
+     "reasons": [
+      "bgImage",
+      "elmPartiallyObscured"
+     ]
+    }
+   ]
+  },
+  {
+   "site": "Empire Painting",
+   "url": "https://empirepaintingcompany.com/",
+   "view": "desktop",
+   "status": "ok",
+   "http": 200,
+   "title": "House Painters in Redding, CA | Empire Painting Company",
+   "axe": "4.10.3",
+   "passes": 49,
+   "violations": [],
+   "needsReview": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 11,
+     "reasons": [
+      "bgOverlap",
+      "bgImage",
+      "elmPartiallyObscured",
+      "elmPartiallyObscuring"
+     ]
+    }
+   ]
+  },
+  {
+   "site": "Numa Financial",
+   "url": "https://numafinancialservices.com/",
+   "view": "phone",
+   "status": "ok",
+   "http": 200,
+   "title": "Numa Financial Services - Bookkeeping and Payroll in Redding, CA",
+   "axe": "4.10.3",
+   "passes": 48,
+   "violations": [],
+   "needsReview": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 6,
+     "reasons": [
+      "bgImage",
+      "unknown",
+      "elmPartiallyObscuring"
+     ]
+    }
+   ]
+  },
+  {
+   "site": "Numa Financial",
+   "url": "https://numafinancialservices.com/",
+   "view": "desktop",
+   "status": "ok",
+   "http": 200,
+   "title": "Numa Financial Services - Bookkeeping and Payroll in Redding, CA",
+   "axe": "4.10.3",
+   "passes": 47,
+   "violations": [],
+   "needsReview": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 14,
+     "reasons": [
+      "bgOverlap",
+      "bgImage",
+      "unknown",
+      "elmPartiallyObscuring"
+     ]
+    }
+   ]
+  },
+  {
+   "site": "MobileHomes4Less",
+   "url": "https://mobilehomes4less.com/",
+   "view": "phone",
+   "status": "ok",
+   "http": 200,
+   "title": "Manufactured Homes in Red Bluff, CA | Mobile Homes 4 Less",
+   "axe": "4.10.3",
+   "passes": 43,
+   "violations": [],
+   "needsReview": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 20,
+     "reasons": [
+      "bgImage",
+      "elmPartiallyObscuring"
+     ]
+    }
+   ]
+  },
+  {
+   "site": "MobileHomes4Less",
+   "url": "https://mobilehomes4less.com/",
+   "view": "desktop",
+   "status": "ok",
+   "http": 200,
+   "title": "Manufactured Homes in Red Bluff, CA | Mobile Homes 4 Less",
+   "axe": "4.10.3",
+   "passes": 43,
+   "violations": [],
+   "needsReview": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 20,
+     "reasons": [
+      "bgImage",
+      "elmPartiallyObscuring"
+     ]
+    }
+   ]
+  },
+  {
+   "site": "Shasta Builds",
+   "url": "https://shastabuilds.com/",
+   "view": "phone",
+   "status": "ok",
+   "http": 200,
+   "title": "Home - Shasta Builders Exchange",
+   "axe": "4.10.3",
+   "passes": 26,
+   "violations": [
+    {
+     "id": "landmark-one-main",
+     "impact": "moderate",
+     "help": "Document should have one main landmark",
+     "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/landmark-one-main?application=playwright",
+     "count": 1,
+     "nodes": [
+      {
+       "target": "html",
+       "summary": "Fix all of the following:\n  Document does not have a main landmark",
+       "html": "<html lang=\"en-US\" prefix=\"og: https://ogp.me/ns#\" class=\"js\">"
+      }
+     ]
+    },
+    {
+     "id": "region",
+     "impact": "moderate",
+     "help": "All page content should be contained by landmarks",
+     "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/region?application=playwright",
+     "count": 1,
+     "nodes": [
+      {
+       "target": "#main-content",
+       "summary": "Fix any of the following:\n  Some page content is not contained by landmarks",
+       "html": "<div id=\"main-content\">"
+      }
+     ]
+    }
+   ],
+   "needsReview": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 7,
+     "reasons": [
+      "bgGradient"
+     ]
+    }
+   ]
+  },
+  {
+   "site": "Shasta Builds",
+   "url": "https://shastabuilds.com/",
+   "view": "desktop",
+   "status": "ok",
+   "http": 200,
+   "title": "Home - Shasta Builders Exchange",
+   "axe": "4.10.3",
+   "passes": 26,
+   "violations": [
+    {
+     "id": "landmark-one-main",
+     "impact": "moderate",
+     "help": "Document should have one main landmark",
+     "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/landmark-one-main?application=playwright",
+     "count": 1,
+     "nodes": [
+      {
+       "target": "html",
+       "summary": "Fix all of the following:\n  Document does not have a main landmark",
+       "html": "<html lang=\"en-US\" prefix=\"og: https://ogp.me/ns#\" class=\"js\">"
+      }
+     ]
+    },
+    {
+     "id": "region",
+     "impact": "moderate",
+     "help": "All page content should be contained by landmarks",
+     "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/region?application=playwright",
+     "count": 1,
+     "nodes": [
+      {
+       "target": "#main-content",
+       "summary": "Fix any of the following:\n  Some page content is not contained by landmarks",
+       "html": "<div id=\"main-content\">"
+      }
+     ]
+    }
+   ],
+   "needsReview": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 7,
+     "reasons": [
+      "bgGradient"
+     ]
+    }
+   ]
+  },
+  {
+   "site": "Taste of Redding",
+   "url": "https://tasteofredding.org/",
+   "view": "phone",
+   "status": "ok",
+   "http": 200,
+   "title": "Taste of Redding 2027 - Sunday, June 13 - Redding West Rotary",
+   "axe": "4.10.3",
+   "passes": 41,
+   "violations": [],
+   "needsReview": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 7,
+     "reasons": [
+      "bgGradient"
+     ]
+    }
+   ]
+  },
+  {
+   "site": "Taste of Redding",
+   "url": "https://tasteofredding.org/",
+   "view": "desktop",
+   "status": "ok",
+   "http": 200,
+   "title": "Taste of Redding 2027 - Sunday, June 13 - Redding West Rotary",
+   "axe": "4.10.3",
+   "passes": 42,
+   "violations": [],
+   "needsReview": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 7,
+     "reasons": [
+      "bgGradient"
+     ]
+    }
+   ]
+  }
+ ]
+}
